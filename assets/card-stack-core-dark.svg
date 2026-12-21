@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="296" viewBox="0 0 420 296" fill="none" role="img" aria-label="LANGUAGES &amp; AI (dark)">
+  <title>LANGUAGES &amp; AI (dark)</title>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  </style>
+  <defs>
+    
+      <linearGradient id="stBg-04-dark" x1="0" y1="0" x2="0" y2="296" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#0F172A"/>
+        <stop offset="100%" stop-color="#0B1120"/>
+      </linearGradient>
+    
+  </defs>
+  
+      <rect x="1" y="1" width="418" height="294" rx="16" fill="url(#stBg-04-dark)" stroke="#3B4F6B" stroke-width="1.3"/>
+      <rect x="24" y="20" width="38" height="26" rx="7" fill="rgba(129, 140, 248, 0.15)" stroke="rgba(165, 180, 252, 0.40)" stroke-width="1"/>
+      <text x="43" y="37.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#A5B4FC">04</text>
+      <text x="74" y="38" class="mono" font-size="14" font-weight="700" letter-spacing="0.4" fill="#FFFFFF">LANGUAGES &amp; AI</text>
+      <line x1="24" y1="60" x2="396" y2="60" stroke="#263449" stroke-width="1.2"/>
+      
+      <g transform="translate(24, 78)">
+        <rect x="0" y="3" width="8" height="8" rx="2" fill="#A5B4FC"/>
+        <text x="20" y="12" class="sans" font-size="15.5" font-weight="600" fill="#F1F5F9">TypeScript &amp; Node 24</text>
+      </g>
+      <g transform="translate(24, 112)">
+        <rect x="0" y="3" width="8" height="8" rx="2" fill="#A5B4FC"/>
+        <text x="20" y="12" class="sans" font-size="15.5" font-weight="600" fill="#F1F5F9">Rust 2024 &amp; Go 1.26</text>
+      </g>
+      <g transform="translate(24, 146)">
+        <rect x="0" y="3" width="8" height="8" rx="2" fill="#A5B4FC"/>
+        <text x="20" y="12" class="sans" font-size="15.5" font-weight="600" fill="#F1F5F9">Python 3.13 &amp; SQL / PLpgSQL</text>
+      </g>
+      <g transform="translate(24, 180)">
+        <rect x="0" y="3" width="8" height="8" rx="2" fill="#A5B4FC"/>
+        <text x="20" y="12" class="sans" font-size="15.5" font-weight="600" fill="#F1F5F9">LLM Orchestration &amp; MCP / ACP</text>
+      </g>
+      <g transform="translate(24, 214)">
+        <rect x="0" y="3" width="8" height="8" rx="2" fill="#A5B4FC"/>
+        <text x="20" y="12" class="sans" font-size="15.5" font-weight="600" fill="#F1F5F9">Multi-Agent Systems &amp; RAG</text>
+      </g>
+      <g transform="translate(24, 248)">
+        <rect x="0" y="3" width="8" height="8" rx="2" fill="#A5B4FC"/>
+        <text x="20" y="12" class="sans" font-size="15.5" font-weight="600" fill="#F1F5F9">PyTorch, Burn &amp; Analytics</text>
+      </g>
+    
+</svg>

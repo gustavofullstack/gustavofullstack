@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="298" viewBox="0 0 840 298" fill="none" role="img" aria-label="Annual Engineering Report KPIs 2026 (dark)">
+  <title>Annual Engineering Report KPIs 2026 (dark)</title>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  </style>
+  <defs>
+    
+      <linearGradient id="kBg-dark" x1="0" y1="0" x2="0" y2="116" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#0F172A"/>
+        <stop offset="100%" stop-color="#0B1120"/>
+      </linearGradient>
+    
+  </defs>
+  
+      <text x="4" y="25" class="mono" font-size="14" font-weight="700" letter-spacing="0.8" fill="#F1F5F9">01 // ANNUAL REPORT (2026)</text>
+      <rect x="598" y="6" width="240" height="28" rx="7" fill="rgba(16, 185, 129, 0.16)" stroke="rgba(52, 211, 153, 0.45)" stroke-width="1"/>
+      <text x="718" y="24.5" text-anchor="middle" class="mono" font-size="11.8" font-weight="700" fill="#34D399">PUBLIC + PRIVATE VERIFIED</text>
+      
+      <g transform="translate(2, 46)">
+        <rect x="0" y="0" width="268" height="116" rx="14" fill="url(#kBg-dark)" stroke="#3B4F6B" stroke-width="1.2"/>
+        <rect x="20" y="16" width="32" height="4" rx="2" fill="#34D399"/>
+        <text x="20" y="39" class="mono" font-size="12" font-weight="700" letter-spacing="0.4" fill="#CBD5E1">TOTAL CONTRIBUTIONS</text>
+        <text x="20" y="79" class="sans" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#34D399">14,401</text>
+        <text x="20" y="102" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">FY 2026 YTD</text>
+      </g>
+      <g transform="translate(286, 46)">
+        <rect x="0" y="0" width="268" height="116" rx="14" fill="url(#kBg-dark)" stroke="#3B4F6B" stroke-width="1.2"/>
+        <rect x="20" y="16" width="32" height="4" rx="2" fill="#FFFFFF"/>
+        <text x="20" y="39" class="mono" font-size="12" font-weight="700" letter-spacing="0.4" fill="#CBD5E1">COMMITS &amp; CODE</text>
+        <text x="20" y="79" class="sans" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#FFFFFF">13,933</text>
+        <text x="20" y="102" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">732 pub · 13.2k priv</text>
+      </g>
+      <g transform="translate(570, 46)">
+        <rect x="0" y="0" width="268" height="116" rx="14" fill="url(#kBg-dark)" stroke="#3B4F6B" stroke-width="1.2"/>
+        <rect x="20" y="16" width="32" height="4" rx="2" fill="#38BDF8"/>
+        <text x="20" y="39" class="mono" font-size="12" font-weight="700" letter-spacing="0.4" fill="#CBD5E1">PULL REQUESTS</text>
+        <text x="20" y="79" class="sans" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#38BDF8">319</text>
+        <text x="20" y="102" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">Created &amp; merged</text>
+      </g>
+      <g transform="translate(2, 178)">
+        <rect x="0" y="0" width="268" height="116" rx="14" fill="url(#kBg-dark)" stroke="#3B4F6B" stroke-width="1.2"/>
+        <rect x="20" y="16" width="32" height="4" rx="2" fill="#A5B4FC"/>
+        <text x="20" y="39" class="mono" font-size="12" font-weight="700" letter-spacing="0.4" fill="#CBD5E1">ISSUES &amp; REVIEWS</text>
+        <text x="20" y="79" class="sans" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#A5B4FC">147</text>
+        <text x="20" y="102" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">139 issues · 8 rev</text>
+      </g>
+      <g transform="translate(286, 178)">
+        <rect x="0" y="0" width="268" height="116" rx="14" fill="url(#kBg-dark)" stroke="#3B4F6B" stroke-width="1.2"/>
+        <rect x="20" y="16" width="32" height="4" rx="2" fill="#34D399"/>
+        <text x="20" y="39" class="mono" font-size="12" font-weight="700" letter-spacing="0.4" fill="#CBD5E1">LONGEST STREAK</text>
+        <text x="20" y="79" class="sans" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#34D399">213d</text>
+        <text x="20" y="102" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">Current: 18d</text>
+      </g>
+      <g transform="translate(570, 178)">
+        <rect x="0" y="0" width="268" height="116" rx="14" fill="url(#kBg-dark)" stroke="#3B4F6B" stroke-width="1.2"/>
+        <rect x="20" y="16" width="32" height="4" rx="2" fill="#FBBF24"/>
+        <text x="20" y="39" class="mono" font-size="12" font-weight="700" letter-spacing="0.4" fill="#CBD5E1">PEAK SINGLE DAY</text>
+        <text x="20" y="79" class="sans" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#FBBF24">676</text>
+        <text x="20" y="102" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">Oct 11 · 245d active</text>
+      </g>
+    
+</svg>

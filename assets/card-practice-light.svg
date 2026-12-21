@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="326" viewBox="0 0 420 326" fill="none" role="img" aria-label="Executive Practice Areas (light)">
+  <title>Executive Practice Areas (light)</title>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  </style>
+  <defs>
+    
+      <linearGradient id="cpBg-light" x1="0" y1="0" x2="0" y2="326" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#F8FAFC"/>
+        <stop offset="100%" stop-color="#F1F5F9"/>
+      </linearGradient>
+    
+  </defs>
+  
+      <rect x="1" y="1" width="418" height="324" rx="16" fill="url(#cpBg-light)" stroke="#94A3B8" stroke-width="1.3"/>
+      <text x="24" y="38" class="mono" font-size="13.5" font-weight="700" letter-spacing="0.4" fill="#047857">03 // PRACTICE AREAS</text>
+      
+      <g transform="translate(24, 60)">
+        <rect x="0" y="0" width="372" height="52" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+        <rect x="0" y="10" width="4" height="32" rx="2" fill="#047857"/>
+        <text x="16" y="23" class="sans" font-size="14.5" font-weight="700" fill="#0F172A">Enterprise SaaS Architecture</text>
+        <text x="16" y="42" class="sans" font-size="13" font-weight="500" fill="#334155">Multi-tenant backends &amp; PG18 RLS</text>
+      </g>
+      <g transform="translate(24, 122)">
+        <rect x="0" y="0" width="372" height="52" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+        <rect x="0" y="10" width="4" height="32" rx="2" fill="#4338CA"/>
+        <text x="16" y="23" class="sans" font-size="14.5" font-weight="700" fill="#0F172A">Applied AI &amp; Automation</text>
+        <text x="16" y="42" class="sans" font-size="13" font-weight="500" fill="#334155">Production LLMs, MCP/ACP &amp; agents</text>
+      </g>
+      <g transform="translate(24, 184)">
+        <rect x="0" y="0" width="372" height="52" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+        <rect x="0" y="10" width="4" height="32" rx="2" fill="#0369A1"/>
+        <text x="16" y="23" class="sans" font-size="14.5" font-weight="700" fill="#0F172A">GovTech &amp; Regulated Systems</text>
+        <text x="16" y="42" class="sans" font-size="13" font-weight="500" fill="#334155">Auditable pipelines &amp; queues</text>
+      </g>
+      <g transform="translate(24, 246)">
+        <rect x="0" y="0" width="372" height="52" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+        <rect x="0" y="10" width="4" height="32" rx="2" fill="#B45309"/>
+        <text x="16" y="23" class="sans" font-size="14.5" font-weight="700" fill="#0F172A">Aerospace &amp; Geospatial</text>
+        <text x="16" y="42" class="sans" font-size="13" font-weight="500" fill="#334155">3D lunar modeling (NASA 2026)</text>
+      </g>
+    
+</svg>

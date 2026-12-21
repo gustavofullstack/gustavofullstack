@@ -12,76 +12,71 @@ const FONT_SANS =
 const FONT_MONO =
   "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace";
 
+// High-contrast WCAG AA+/AAA palettes
 const THEMES = {
   dark: {
     canvas: "#080C14",
-    surface: "#0D131F",
-    surfaceAlt: "#111927",
-    surfaceGradEnd: "#0A0F1A",
-    border: "#1E293B",
-    borderStrong: "#334155",
-    grid: "#152033",
-    text: "#F8FAFC",
-    textSoft: "#CBD5E1",
-    textMuted: "#94A3B8",
-    textDim: "#64748B",
-    emerald: "#10B981",
-    emeraldSoft: "rgba(16, 185, 129, 0.12)",
-    emeraldBorder: "rgba(16, 185, 129, 0.30)",
-    steel: "#38BDF8",
-    steelSoft: "rgba(56, 189, 248, 0.11)",
-    steelBorder: "rgba(56, 189, 248, 0.28)",
-    indigo: "#818CF8",
-    indigoSoft: "rgba(129, 140, 248, 0.11)",
-    indigoBorder: "rgba(129, 140, 248, 0.28)",
-    amber: "#F59E0B",
-    amberSoft: "rgba(245, 158, 11, 0.11)",
-    amberBorder: "rgba(245, 158, 11, 0.30)",
-    track: "#172133",
-    rowCard: "#0B111C",
-    heat: ["#151D2B", "#064E3B", "#047857", "#10B981", "#34D399"],
-    barDefault: "#2563EB",
-    barDefaultEnd: "#38BDF8",
-    barPeak: "#10B981",
-    barPeakEnd: "#34D399",
-    barZero: "#1E293B",
-    glowOp1: "0.10",
-    glowOp2: "0.08",
+    surface: "#0F172A",
+    surfaceEnd: "#0B1120",
+    rowCard: "#0A101D",
+    border: "#263449",
+    borderStrong: "#3B4F6B",
+    grid: "#18243A",
+    text: "#FFFFFF",
+    textSoft: "#F1F5F9",
+    textMuted: "#CBD5E1",
+    emerald: "#34D399",
+    emeraldFill: "#10B981",
+    emeraldSoft: "rgba(16, 185, 129, 0.16)",
+    emeraldBorder: "rgba(52, 211, 153, 0.45)",
+    sky: "#38BDF8",
+    skySoft: "rgba(56, 189, 248, 0.15)",
+    skyBorder: "rgba(56, 189, 248, 0.42)",
+    indigo: "#A5B4FC",
+    indigoSoft: "rgba(129, 140, 248, 0.15)",
+    indigoBorder: "rgba(165, 180, 252, 0.40)",
+    amber: "#FBBF24",
+    amberSoft: "rgba(245, 158, 11, 0.15)",
+    amberBorder: "rgba(251, 191, 36, 0.42)",
+    track: "#1E293B",
+    heat: ["#182234", "#065F46", "#059669", "#10B981", "#34D399"],
+    barDefTop: "#60A5FA",
+    barDefBot: "#2563EB",
+    barPeakTop: "#34D399",
+    barPeakBot: "#059669",
+    barZero: "#334155",
   },
   light: {
     canvas: "#FFFFFF",
     surface: "#F8FAFC",
-    surfaceAlt: "#F1F5F9",
-    surfaceGradEnd: "#F3F6FA",
-    border: "#E2E8F0",
-    borderStrong: "#CBD5E1",
-    grid: "#E8EEF5",
-    text: "#0F172A",
-    textSoft: "#334155",
-    textMuted: "#475569",
-    textDim: "#64748B",
-    emerald: "#059669",
-    emeraldSoft: "rgba(5, 150, 105, 0.08)",
-    emeraldBorder: "rgba(5, 150, 105, 0.24)",
-    steel: "#0284C7",
-    steelSoft: "rgba(2, 132, 199, 0.08)",
-    steelBorder: "rgba(2, 132, 199, 0.24)",
-    indigo: "#4F46E5",
-    indigoSoft: "rgba(79, 70, 229, 0.08)",
-    indigoBorder: "rgba(79, 70, 229, 0.24)",
-    amber: "#D97706",
-    amberSoft: "rgba(217, 119, 6, 0.08)",
-    amberBorder: "rgba(217, 119, 6, 0.24)",
-    track: "#E2E8F0",
+    surfaceEnd: "#F1F5F9",
     rowCard: "#FFFFFF",
-    heat: ["#E8EEF5", "#A7F3D0", "#34D399", "#059669", "#065F46"],
-    barDefault: "#1D4ED8",
-    barDefaultEnd: "#38BDF8",
-    barPeak: "#059669",
-    barPeakEnd: "#10B981",
-    barZero: "#CBD5E1",
-    glowOp1: "0.06",
-    glowOp2: "0.05",
+    border: "#CBD5E1",
+    borderStrong: "#94A3B8",
+    grid: "#E2E8F0",
+    text: "#0F172A",
+    textSoft: "#1E293B",
+    textMuted: "#334155",
+    emerald: "#047857",
+    emeraldFill: "#059669",
+    emeraldSoft: "rgba(5, 150, 105, 0.10)",
+    emeraldBorder: "rgba(4, 120, 87, 0.35)",
+    sky: "#0369A1",
+    skySoft: "rgba(2, 132, 199, 0.10)",
+    skyBorder: "rgba(3, 105, 161, 0.32)",
+    indigo: "#4338CA",
+    indigoSoft: "rgba(79, 70, 229, 0.10)",
+    indigoBorder: "rgba(67, 56, 202, 0.32)",
+    amber: "#B45309",
+    amberSoft: "rgba(217, 119, 6, 0.10)",
+    amberBorder: "rgba(180, 83, 9, 0.34)",
+    track: "#E2E8F0",
+    heat: ["#E2E8F0", "#A7F3D0", "#34D399", "#059669", "#065F46"],
+    barDefTop: "#3B82F6",
+    barDefBot: "#1D4ED8",
+    barPeakTop: "#10B981",
+    barPeakBot: "#047857",
+    barZero: "#94A3B8",
   },
 };
 
@@ -128,209 +123,203 @@ function svgWrapper({ width, height, title, defs, body }) {
 }
 
 // ---------------------------------------------------------------------------
-// 1. EXECUTIVE HERO BANNER (1200 x 268)
+// 1. HERO (840 x 252) — 1-column mobile-first ultra-legible
 // ---------------------------------------------------------------------------
 function renderHero(m, mode) {
   const t = THEMES[mode];
   const c = m.contributions;
 
-  const summaryRows = [
-    { k: `${m.year} Output`, v: `${fmtNum(c.total)} contributions`, color: t.emerald },
-    { k: "Consistency", v: `${c.maxStreak}d streak · ${c.activeDays} active days`, color: t.text },
-    { k: "Core Stack", v: "TypeScript · Go · Rust · Python", color: t.textSoft },
-    { k: "Recognition", v: "NASA Space Apps 2026 (@Braspace)", color: t.steel },
-  ];
-
-  const rowsSvg = summaryRows
-    .map((r, i) => {
-      const y = 66 + i * 38;
-      const divider =
-        i < summaryRows.length - 1
-          ? `<line x1="22" y1="${y + 16}" x2="366" y2="${y + 16}" stroke="${t.border}" stroke-width="1"/>`
-          : "";
-      return `
-      <text x="22" y="${y}" class="mono" font-size="10.8" font-weight="600" fill="${t.textMuted}">${esc(r.k)}</text>
-      <text x="366" y="${y}" text-anchor="end" class="sans" font-size="12.5" font-weight="600" fill="${r.color}">${esc(r.v)}</text>
-      ${divider}`;
-    })
-    .join("");
-
   return svgWrapper({
-    width: 1200,
-    height: 268,
-    title: `Gustavo Mendes — Executive Engineering Profile (${mode})`,
+    width: 840,
+    height: 252,
+    title: `Gustavo Mendes — Executive Profile (${mode})`,
     defs: `
-      <linearGradient id="heroBg-${mode}" x1="0" y1="0" x2="1200" y2="268" gradientUnits="userSpaceOnUse">
+      <linearGradient id="hBg-${mode}" x1="0" y1="0" x2="840" y2="252" gradientUnits="userSpaceOnUse">
         <stop offset="0%" stop-color="${t.surface}"/>
-        <stop offset="100%" stop-color="${t.canvas}"/>
+        <stop offset="100%" stop-color="${t.surfaceEnd}"/>
       </linearGradient>
-      <linearGradient id="heroLine-${mode}" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-        <stop offset="0%" stop-color="${t.emerald}"/>
-        <stop offset="50%" stop-color="${t.steel}"/>
+      <linearGradient id="hBar-${mode}" x1="0" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="${t.emeraldFill}"/>
+        <stop offset="55%" stop-color="${t.sky}"/>
         <stop offset="100%" stop-color="${t.indigo}"/>
       </linearGradient>
-      <radialGradient id="heroGlow-${mode}" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 80) scale(360 220)">
-        <stop offset="0%" stop-color="${t.emerald}" stop-opacity="${t.glowOp1}"/>
-        <stop offset="100%" stop-color="${t.emerald}" stop-opacity="0"/>
-      </radialGradient>
-      <radialGradient id="heroGlow2-${mode}" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 220) scale(340 190)">
-        <stop offset="0%" stop-color="${t.steel}" stop-opacity="${t.glowOp2}"/>
-        <stop offset="100%" stop-color="${t.steel}" stop-opacity="0"/>
-      </radialGradient>
-      <pattern id="heroGrid-${mode}" width="44" height="44" patternUnits="userSpaceOnUse">
-        <path d="M 44 0 L 0 0 0 44" fill="none" stroke="${t.grid}" stroke-width="0.8"/>
-      </pattern>
-      <clipPath id="heroClip-${mode}">
-        <rect x="1" y="1" width="1198" height="266" rx="18"/>
+      <clipPath id="hClip-${mode}">
+        <rect x="1" y="1" width="838" height="250" rx="18"/>
       </clipPath>
     `,
     body: `
-      <g clip-path="url(#heroClip-${mode})">
-        <rect x="0" y="0" width="1200" height="268" fill="url(#heroBg-${mode})"/>
-        <rect x="0" y="0" width="1200" height="268" fill="url(#heroGrid-${mode})" opacity="0.45"/>
-        <rect x="0" y="0" width="1200" height="268" fill="url(#heroGlow-${mode})"/>
-        <rect x="0" y="0" width="1200" height="268" fill="url(#heroGlow2-${mode})"/>
-        <rect x="0" y="0" width="1200" height="3" fill="url(#heroLine-${mode})"/>
+      <g clip-path="url(#hClip-${mode})">
+        <rect x="0" y="0" width="840" height="252" fill="url(#hBg-${mode})"/>
+        <rect x="0" y="0" width="840" height="4" fill="url(#hBar-${mode})"/>
 
-        <!-- Left Identity Column -->
-        <g transform="translate(46, 44)">
-          <rect x="0" y="0" width="444" height="26" rx="6" fill="${t.emeraldSoft}" stroke="${t.emeraldBorder}" stroke-width="0.9"/>
-          <text x="14" y="17" class="mono" font-size="10.4" font-weight="700" letter-spacing="0.9" fill="${t.emerald}">EXECUTIVE PROFILE  ·  UBERLÂNDIA, MG — BRAZIL</text>
+        <!-- Eyebrow -->
+        <rect x="32" y="28" width="440" height="28" rx="7" fill="${t.emeraldSoft}" stroke="${t.emeraldBorder}" stroke-width="1"/>
+        <text x="48" y="46.5" class="mono" font-size="12.5" font-weight="700" letter-spacing="0.6" fill="${t.emerald}">EXECUTIVE PROFILE · UBERLÂNDIA, MG — BR</text>
 
-          <text x="0" y="90" class="sans" font-size="50" font-weight="800" letter-spacing="-1.6" fill="${t.text}">Gustavo Mendes</text>
-          <text x="0" y="122" class="mono" font-size="14.5" font-weight="600" fill="${t.steel}">@gustavofullstack</text>
-          <text x="164" y="122" class="mono" font-size="13.5" fill="${t.textDim}">·</text>
-          <text x="180" y="122" class="sans" font-size="14.5" font-weight="500" fill="${t.textSoft}">Computer &amp; Software Engineer</text>
+        <!-- Display Name -->
+        <text x="32" y="110" class="sans" font-size="48" font-weight="800" letter-spacing="-1.4" fill="${t.text}">Gustavo Mendes</text>
 
-          <text x="0" y="158" class="sans" font-size="16.5" font-weight="600" fill="${t.text}">Founder &amp; Principal Systems Architect @ TriQHub</text>
-          <text x="0" y="182" class="sans" font-size="13.5" fill="${t.textMuted}">Enterprise SaaS · Applied AI · GovTech &amp; Distributed Systems</text>
-        </g>
+        <!-- Handle and Engineer -->
+        <text x="32" y="139" class="mono" font-size="16" font-weight="700" fill="${t.sky}">@gustavofullstack</text>
+        <text x="210" y="139" class="sans" font-size="16" font-weight="600" fill="${t.textMuted}">· Computer &amp; Software Engineer</text>
 
-        <!-- Right Executive Summary Card -->
-        <g transform="translate(766, 36)">
-          <rect x="0" y="0" width="388" height="196" rx="14" fill="${t.rowCard}" stroke="${t.borderStrong}" stroke-width="1"/>
-          <text x="22" y="29" class="mono" font-size="10.2" font-weight="700" letter-spacing="1.1" fill="${t.textMuted}">AT A GLANCE</text>
-          <rect x="282" y="15" width="84" height="20" rx="5" fill="${t.steelSoft}" stroke="${t.steelBorder}" stroke-width="0.8"/>
-          <text x="324" y="28.5" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" fill="${t.steel}">FY ${m.year}</text>
-          <line x1="22" y1="42" x2="366" y2="42" stroke="${t.border}" stroke-width="1"/>
-          ${rowsSvg}
-        </g>
+        <!-- Role and Focus -->
+        <text x="32" y="172" class="sans" font-size="20" font-weight="700" fill="${t.textSoft}">Founder &amp; Principal Systems Architect @ TriQHub</text>
+
+        <!-- Highlight Strip -->
+        <line x1="32" y1="194" x2="808" y2="194" stroke="${t.border}" stroke-width="1.2"/>
+        <circle cx="40" cy="221" r="4.5" fill="${t.emeraldFill}"/>
+        <text x="54" y="226" class="sans" font-size="15" font-weight="700" fill="${t.text}">${fmtNum(c.total)}+ Contribs (${m.year})</text>
+
+        <circle cx="292" cy="221" r="4.5" fill="${t.sky}"/>
+        <text x="306" y="226" class="sans" font-size="15" font-weight="700" fill="${t.text}">${c.maxStreak}d Max Streak</text>
+
+        <circle cx="472" cy="221" r="4.5" fill="${t.amber}"/>
+        <text x="486" y="226" class="sans" font-size="15" font-weight="700" fill="${t.text}">NASA Space Apps 2026 (@Braspace)</text>
       </g>
-      <rect x="1" y="1" width="1198" height="266" rx="18" stroke="${t.border}" stroke-width="1.2"/>
+      <rect x="1" y="1" width="838" height="250" rx="18" stroke="${t.borderStrong}" stroke-width="1.3"/>
     `,
   });
 }
 
 // ---------------------------------------------------------------------------
-// 2. ANNUAL ENGINEERING ACTIVITY & COMMIT REPORT (1200 x 508)
+// 2. ANNUAL KPIs 3x2 GRID (840 x 304) — big, crisp numbers
 // ---------------------------------------------------------------------------
-function renderAnnualReport(m, mode) {
+function renderAnnualKpis(m, mode) {
   const t = THEMES[mode];
   const c = m.contributions;
   const reviews = Number(c.reviews || 0);
   const codeContribs = Number(c.publicCommits || 0) + Number(c.restricted || 0);
   const issuesAndReviews = Number(c.issues || 0) + reviews;
-  const monthly = m.monthly || [];
-  const activeMonths = monthly.filter((x) => x.total > 0);
-  const avgActiveMonth = activeMonths.length
-    ? Math.round(activeMonths.reduce((s, x) => s + x.total, 0) / activeMonths.length)
-    : 0;
-  const peakMonth = monthly.reduce((best, cur) => (cur.total > best.total ? cur : best), {
-    month: "—",
-    total: 0,
-  });
 
-  // 6 KPI Cards across 1200px: width=184, gap=19.2 => total=1198
-  const kpis = [
+  const cards = [
     { label: "TOTAL CONTRIBUTIONS", val: fmtNum(c.total), sub: `FY ${m.year} YTD`, color: t.emerald },
     { label: "COMMITS & CODE", val: fmtNum(codeContribs), sub: `${fmtNum(c.publicCommits)} pub · ${fmtCompact(c.restricted)} priv`, color: t.text },
-    { label: "PULL REQUESTS", val: fmtNum(c.pullRequests), sub: "Created & merged", color: t.steel },
+    { label: "PULL REQUESTS", val: fmtNum(c.pullRequests), sub: "Created & merged", color: t.sky },
     { label: "ISSUES & REVIEWS", val: fmtNum(issuesAndReviews), sub: `${fmtNum(c.issues)} issues · ${reviews} rev`, color: t.indigo },
     { label: "LONGEST STREAK", val: `${c.maxStreak}d`, sub: `Current: ${c.currentStreak}d`, color: t.emerald },
     { label: "PEAK SINGLE DAY", val: fmtNum(c.peakDay?.count || 0), sub: `${fmtShortDate(c.peakDay?.date)} · ${c.activeDays}d active`, color: t.amber },
   ];
 
-  const kpiCards = kpis
-    .map((k, i) => {
-      const kx = 1 + i * 202.8;
+  const cardW = 268;
+  const cardH = 116;
+  const gapX = 16;
+  const gapY = 16;
+
+  const nodes = cards
+    .map((k, idx) => {
+      const col = idx % 3;
+      const row = Math.floor(idx / 3);
+      const x = 2 + col * (cardW + gapX);
+      const y = 46 + row * (cardH + gapY);
       return `
-      <g transform="translate(${kx.toFixed(1)}, 42)">
-        <rect x="0" y="0" width="184" height="78" rx="12" fill="url(#arCard-${mode})" stroke="${t.border}" stroke-width="1.1"/>
-        <rect x="14" y="12" width="22" height="3" rx="1.5" fill="${k.color}"/>
-        <text x="14" y="30" class="mono" font-size="9.2" font-weight="700" letter-spacing="0.5" fill="${t.textMuted}">${esc(k.label)}</text>
-        <text x="14" y="55" class="sans" font-size="25" font-weight="800" letter-spacing="-0.8" fill="${k.color}">${esc(k.val)}</text>
-        <text x="14" y="70" class="mono" font-size="9.6" fill="${t.textSoft}">${esc(k.sub)}</text>
+      <g transform="translate(${x}, ${y})">
+        <rect x="0" y="0" width="${cardW}" height="${cardH}" rx="14" fill="url(#kBg-${mode})" stroke="${t.borderStrong}" stroke-width="1.2"/>
+        <rect x="20" y="16" width="32" height="4" rx="2" fill="${k.color}"/>
+        <text x="20" y="39" class="mono" font-size="12" font-weight="700" letter-spacing="0.4" fill="${t.textMuted}">${esc(k.label)}</text>
+        <text x="20" y="79" class="sans" font-size="38" font-weight="800" letter-spacing="-1.2" fill="${k.color}">${esc(k.val)}</text>
+        <text x="20" y="102" class="sans" font-size="13.5" font-weight="600" fill="${t.textSoft}">${esc(k.sub)}</text>
       </g>`;
     })
     .join("");
 
-  // Monthly Bar Chart (12 bars, y=136..296, height=160)
+  return svgWrapper({
+    width: 840,
+    height: 298,
+    title: `Annual Engineering Report KPIs ${m.year} (${mode})`,
+    defs: `
+      <linearGradient id="kBg-${mode}" x1="0" y1="0" x2="0" y2="${cardH}" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="${t.surface}"/>
+        <stop offset="100%" stop-color="${t.surfaceEnd}"/>
+      </linearGradient>
+    `,
+    body: `
+      <text x="4" y="25" class="mono" font-size="14" font-weight="700" letter-spacing="0.8" fill="${t.textSoft}">01 // ANNUAL REPORT (${m.year})</text>
+      <rect x="598" y="6" width="240" height="28" rx="7" fill="${t.emeraldSoft}" stroke="${t.emeraldBorder}" stroke-width="1"/>
+      <text x="718" y="24.5" text-anchor="middle" class="mono" font-size="11.8" font-weight="700" fill="${t.emerald}">PUBLIC + PRIVATE VERIFIED</text>
+      ${nodes}
+    `,
+  });
+}
+
+// ---------------------------------------------------------------------------
+// 3. ANNUAL CHARTS: MONTHLY BARS + 53x7 HEATMAP (840 x 458)
+// ---------------------------------------------------------------------------
+function renderAnnualCharts(m, mode) {
+  const t = THEMES[mode];
+  const monthly = m.monthly || [];
+  const peakMonth = monthly.reduce((best, cur) => (cur.total > best.total ? cur : best), {
+    month: "—",
+    total: 0,
+  });
+
+  // Monthly Bar Chart (y=1..218)
   const maxMonthVal = Math.max(...monthly.map((x) => x.total), 1);
-  const chartX = 34;
-  const chartBaseY = 266;
-  const maxBarH = 62;
-  const slotW = (1198 - 68) / 12; // ~94.16px
-  const barW = 46;
+  const chartX = 24;
+  const chartBaseY = 178;
+  const maxBarH = 92;
+  const slotW = (840 - 48) / 12; // 66px
+  const barW = 38;
 
   const barsSvg = monthly
     .map((mo, i) => {
       const cx = chartX + i * slotW + slotW / 2;
       const bx = cx - barW / 2;
       const isPeak = mo.total > 0 && mo.month === peakMonth.month;
-      const h = mo.total > 0 ? Math.max(5, Math.round((mo.total / maxMonthVal) * maxBarH)) : 3;
+      const h = mo.total > 0 ? Math.max(6, Math.round((mo.total / maxMonthVal) * maxBarH)) : 4;
       const by = chartBaseY - h;
       const fill =
         mo.total === 0
           ? t.barZero
           : isPeak
-            ? `url(#barPeakGrad-${mode})`
-            : `url(#barDefGrad-${mode})`;
+            ? `url(#acPeak-${mode})`
+            : `url(#acDef-${mode})`;
       const valLabel = mo.total === 0 ? "0" : fmtCompact(mo.total);
-      const valColor = isPeak ? t.emerald : mo.total === 0 ? t.textDim : t.textSoft;
+      const valColor = isPeak ? t.emerald : mo.total === 0 ? t.textMuted : t.textSoft;
 
       return `
       <g>
-        <rect x="${bx.toFixed(1)}" y="${by}" width="${barW}" height="${h}" rx="4" fill="${fill}"/>
-        <text x="${cx.toFixed(1)}" y="${by - 6}" text-anchor="middle" class="mono" font-size="10.2" font-weight="${isPeak ? "700" : "600"}" fill="${valColor}">${esc(valLabel)}</text>
-        <text x="${cx.toFixed(1)}" y="${chartBaseY + 18}" text-anchor="middle" class="mono" font-size="10.5" font-weight="${isPeak ? "700" : "500"}" fill="${isPeak ? t.text : t.textMuted}">${esc(mo.month)}</text>
+        <rect x="${bx.toFixed(1)}" y="${by}" width="${barW}" height="${h}" rx="5" fill="${fill}"/>
+        <text x="${cx.toFixed(1)}" y="${by - 8}" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="${valColor}">${esc(valLabel)}</text>
+        <text x="${cx.toFixed(1)}" y="${chartBaseY + 23}" text-anchor="middle" class="mono" font-size="12.5" font-weight="${isPeak ? "700" : "600"}" fill="${isPeak ? t.text : t.textMuted}">${esc(mo.month)}</text>
       </g>`;
     })
     .join("");
 
-  // Annual Heatmap Matrix (52-53 weeks x 7 days, card y=308..506, height=198)
+  // Annual Heatmap 53x7 (y=236..456, height=220)
   const weeks = m.calendarDays || [];
-  const cell = 14;
-  const gap = 4.2;
-  const step = cell + gap; // 18.2px
-  const totalGridW = weeks.length * step - gap;
-  const gridStartX = Math.round((1200 - totalGridW) / 2) + 18;
-  const gridStartY = 368;
+  const cell = 11.4;
+  const gap = 2.8;
+  const step = cell + gap; // 14.2px
+  const gridW = weeks.length * step - gap;
+  const gridStartX = Math.round((840 - gridW) / 2) + 18;
+  const gridStartY = 306;
 
-  // Month labels above heatmap columns
   const monthNamesShort = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   const seenMonths = new Set();
-  const heatMonthLabels = [];
+  const monthLabels = [];
   weeks.forEach((week, wi) => {
     const firstOfMonth = week.find((d) => d.date && d.date.endsWith("-01")) || (wi === 0 ? week[0] : null);
     if (firstOfMonth && firstOfMonth.date) {
       const mKey = firstOfMonth.date.slice(0, 7);
-      const yNum = Number(firstOfMonth.date.slice(0, 4));
-      if (yNum === m.year && !seenMonths.has(mKey)) {
+      if (Number(firstOfMonth.date.slice(0, 4)) === m.year && !seenMonths.has(mKey)) {
         seenMonths.add(mKey);
         const mIdx = Number(firstOfMonth.date.slice(5, 7)) - 1;
-        heatMonthLabels.push({
-          x: gridStartX + wi * step,
-          label: monthNamesShort[mIdx] || "",
-        });
+        monthLabels.push({ x: gridStartX + wi * step, label: monthNamesShort[mIdx] || "" });
       }
     }
   });
 
-  const heatMonthSvg = heatMonthLabels
-    .map(
-      (ml) =>
-        `<text x="${ml.x.toFixed(1)}" y="${gridStartY - 8}" class="mono" font-size="10" font-weight="600" fill="${t.textMuted}">${esc(ml.label)}</text>`,
-    )
+  const heatMonthsSvg = monthLabels
+    .map((ml) => `<text x="${ml.x.toFixed(1)}" y="${gridStartY - 10}" class="mono" font-size="11.5" font-weight="600" fill="${t.textMuted}">${esc(ml.label)}</text>`)
+    .join("");
+
+  const dayLabelsSvg = [
+    { row: 1, text: "Mon" },
+    { row: 3, text: "Wed" },
+    { row: 5, text: "Fri" },
+  ]
+    .map((dl) => `<text x="${gridStartX - 8}" y="${(gridStartY + dl.row * step + 9.5).toFixed(1)}" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="${t.textMuted}">${dl.text}</text>`)
     .join("");
 
   const heatCellsSvg = weeks
@@ -340,324 +329,246 @@ function renderAnnualReport(m, mode) {
           const x = gridStartX + wi * step;
           const y = gridStartY + di * step;
           const lv = Math.max(0, Math.min(4, Number(day.level || 0)));
-          const color = t.heat[lv];
-          return `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${cell}" height="${cell}" rx="3" fill="${color}"/>`;
+          return `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${cell}" height="${cell}" rx="2.5" fill="${t.heat[lv]}"/>`;
         })
         .join(""),
     )
     .join("");
 
   const legendBoxes = t.heat
-    .map((col, idx) => `<rect x="${1068 + idx * 16}" y="328" width="12" height="12" rx="2.5" fill="${col}"/>`)
+    .map((col, idx) => `<rect x="${694 + idx * 16}" y="255" width="13" height="13" rx="3" fill="${col}"/>`)
     .join("");
 
-  // Day-of-week labels
-  const dayLabels = [
-    { row: 1, text: "Mon" },
-    { row: 3, text: "Wed" },
-    { row: 5, text: "Fri" },
-  ]
-    .map(
-      (dl) =>
-        `<text x="${gridStartX - 10}" y="${(gridStartY + dl.row * step + 10.5).toFixed(1)}" text-anchor="end" class="mono" font-size="9.5" fill="${t.textMuted}">${dl.text}</text>`,
-    )
-    .join("");
-
-  // Yearly historical comparison string
   const yh = m.yearlyHistory || {};
   const histStr = Object.keys(yh)
     .sort()
-    .map((yr) => `${yr} (${fmtNum(yh[yr])})`)
+    .map((yr) => `${yr}: ${fmtNum(yh[yr])}`)
     .join("  ·  ");
 
   return svgWrapper({
-    width: 1200,
-    height: 516,
-    title: `Annual Engineering Activity & Commit Report ${m.year} (${mode})`,
+    width: 840,
+    height: 456,
+    title: `Monthly Delivery & Annual Contribution Heatmap ${m.year} (${mode})`,
     defs: `
-      <linearGradient id="arCard-${mode}" x1="0" y1="0" x2="0" y2="100%" gradientUnits="objectBoundingBox">
+      <linearGradient id="acBg-${mode}" x1="0" y1="0" x2="0" y2="100%" gradientUnits="objectBoundingBox">
         <stop offset="0%" stop-color="${t.surface}"/>
-        <stop offset="100%" stop-color="${t.surfaceGradEnd}"/>
+        <stop offset="100%" stop-color="${t.surfaceEnd}"/>
       </linearGradient>
-      <linearGradient id="barDefGrad-${mode}" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
-        <stop offset="0%" stop-color="${t.barDefaultEnd}"/>
-        <stop offset="100%" stop-color="${t.barDefault}"/>
+      <linearGradient id="acDef-${mode}" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+        <stop offset="0%" stop-color="${t.barDefTop}"/>
+        <stop offset="100%" stop-color="${t.barDefBot}"/>
       </linearGradient>
-      <linearGradient id="barPeakGrad-${mode}" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
-        <stop offset="0%" stop-color="${t.barPeakEnd}"/>
-        <stop offset="100%" stop-color="${t.barPeak}"/>
+      <linearGradient id="acPeak-${mode}" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+        <stop offset="0%" stop-color="${t.barPeakTop}"/>
+        <stop offset="100%" stop-color="${t.barPeakBot}"/>
       </linearGradient>
     `,
     body: `
-      <!-- Section Header -->
-      <text x="4" y="23" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.3" fill="${t.textMuted}">01 // ANNUAL ENGINEERING ACTIVITY &amp; COMMIT REPORT (${m.year})</text>
-      <line x1="478" y1="19" x2="998" y2="19" stroke="${t.border}" stroke-width="1"/>
-      <rect x="1012" y="7" width="186" height="22" rx="6" fill="${t.emeraldSoft}" stroke="${t.emeraldBorder}" stroke-width="0.9"/>
-      <text x="1105" y="21.5" text-anchor="middle" class="mono" font-size="9.4" font-weight="700" fill="${t.emerald}">VERIFIED · PUBLIC + PRIVATE</text>
-
-      <!-- 6 KPI Cards -->
-      ${kpiCards}
-
-      <!-- Monthly Bar Chart Card -->
-      <rect x="1" y="136" width="1198" height="160" rx="14" fill="url(#arCard-${mode})" stroke="${t.border}" stroke-width="1.2"/>
-      <text x="26" y="162" class="mono" font-size="10.2" font-weight="700" letter-spacing="1" fill="${t.steel}">MONTHLY DELIVERY VOLUME (JAN – DEC ${m.year})</text>
-      <text x="1174" y="162" text-anchor="end" class="mono" font-size="10.2" font-weight="600" fill="${t.textSoft}">Peak: ${esc(peakMonth.month)} (${fmtNum(peakMonth.total)})  ·  Avg active month: ${fmtNum(avgActiveMonth)}/mo</text>
-      <line x1="34" y1="266" x2="1166" y2="266" stroke="${t.borderStrong}" stroke-width="1"/>
+      <!-- Monthly Delivery Volume Card -->
+      <rect x="1" y="1" width="838" height="218" rx="16" fill="url(#acBg-${mode})" stroke="${t.borderStrong}" stroke-width="1.2"/>
+      <text x="26" y="34" class="mono" font-size="13.5" font-weight="700" letter-spacing="0.6" fill="${t.sky}">MONTHLY DELIVERY VOLUME (${m.year})</text>
+      <text x="814" y="34" text-anchor="end" class="sans" font-size="14" font-weight="700" fill="${t.emerald}">Peak: ${esc(peakMonth.month)} (${fmtNum(peakMonth.total)})</text>
+      <line x1="24" y1="${chartBaseY}" x2="816" y2="${chartBaseY}" stroke="${t.borderStrong}" stroke-width="1.2"/>
       ${barsSvg}
 
-      <!-- Annual Contribution Heatmap Card -->
-      <rect x="1" y="312" width="1198" height="202" rx="14" fill="url(#arCard-${mode})" stroke="${t.border}" stroke-width="1.2"/>
-      <text x="26" y="338" class="mono" font-size="10.2" font-weight="700" letter-spacing="1" fill="${t.emerald}">ANNUAL CONTRIBUTION MATRIX (${weeks.length} WEEKS · PUBLIC + PRIVATE)</text>
-      <text x="1058" y="338" text-anchor="end" class="mono" font-size="9.8" fill="${t.textMuted}">Less</text>
+      <!-- Annual Contribution Matrix Card -->
+      <rect x="1" y="236" width="838" height="218" rx="16" fill="url(#acBg-${mode})" stroke="${t.borderStrong}" stroke-width="1.2"/>
+      <text x="26" y="267" class="mono" font-size="13.5" font-weight="700" letter-spacing="0.6" fill="${t.emerald}">ANNUAL MATRIX (${weeks.length} WEEKS · 365 DAYS)</text>
+      <text x="684" y="266" text-anchor="end" class="mono" font-size="12" font-weight="600" fill="${t.textMuted}">Less</text>
       ${legendBoxes}
-      <text x="1152" y="338" class="mono" font-size="9.8" fill="${t.textMuted}">More</text>
+      <text x="780" y="266" class="mono" font-size="12" font-weight="600" fill="${t.textMuted}">More</text>
 
-      ${heatMonthSvg}
-      ${dayLabels}
+      ${heatMonthsSvg}
+      ${dayLabelsSvg}
       ${heatCellsSvg}
 
-      <text x="26" y="502" class="mono" font-size="10" fill="${t.textSoft}">Annual History:  ${esc(histStr)}</text>
-      <text x="1174" y="502" text-anchor="end" class="mono" font-size="10" fill="${t.textMuted}">Source: GitHub GraphQL API  ·  Updated ${esc(m.updatedAt)}</text>
+      <text x="26" y="434" class="mono" font-size="12.2" font-weight="600" fill="${t.textSoft}">${esc(histStr)}</text>
+      <text x="814" y="434" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="${t.textMuted}">Updated ${esc(m.updatedAt)}</text>
     `,
   });
 }
 
 // ---------------------------------------------------------------------------
-// 3. CODEBASE TELEMETRY & PRACTICE AREAS (1200 x 320)
+// 4. RESPONSIVE CARD: CODEBASE LANGUAGES (420 x 326) -> width="400"
 // ---------------------------------------------------------------------------
-function renderCapabilities(m, mode) {
+function renderCardLanguages(m, mode) {
   const t = THEMES[mode];
   const langs = m.languages || [];
+  const barX = 24;
+  const barY = 66;
+  const barW = 372;
 
-  const barX = 28;
-  const barY = 114;
-  const barW = 527;
-  let stackCursor = 0;
-  const stackedSegs = langs
+  let cur = 0;
+  const segs = langs
     .map((l, idx) => {
-      const segW =
-        idx === langs.length - 1
-          ? Math.max(0, barW - stackCursor)
-          : Number(((l.percentage / 100) * barW).toFixed(2));
-      const rect = `<rect x="${(barX + stackCursor).toFixed(2)}" y="${barY}" width="${Math.max(segW, 2).toFixed(2)}" height="12" fill="${l.color}"/>`;
-      stackCursor += segW;
-      return rect;
+      const segW = idx === langs.length - 1
+        ? Math.max(0, barW - cur)
+        : Number(((l.percentage / 100) * barW).toFixed(2));
+      const r = `<rect x="${(barX + cur).toFixed(2)}" y="${barY}" width="${Math.max(segW, 3).toFixed(2)}" height="14" fill="${l.color}"/>`;
+      cur += segW;
+      return r;
     })
     .join("");
 
-  const langRows = langs
+  const rows = langs
     .map((l, idx) => {
-      const y = 144 + idx * 25;
-      const trackW = 290;
+      const y = 104 + idx * 31;
+      const trackW = 186;
       const fillW = Math.max(6, Number(((l.percentage / 100) * trackW).toFixed(1)));
       return `
-      <g transform="translate(28, ${y})">
-        <circle cx="5" cy="8.5" r="4.5" fill="${l.color}"/>
-        <text x="18" y="12.5" class="sans" font-size="12.8" font-weight="600" fill="${t.textSoft}">${esc(l.name)}</text>
-        <rect x="164" y="4.5" width="${trackW}" height="8" rx="4" fill="${t.track}"/>
-        <rect x="164" y="4.5" width="${fillW}" height="8" rx="4" fill="${l.color}"/>
-        <text x="527" y="12.5" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="${t.text}">${l.percentage.toFixed(1)}%</text>
-      </g>`;
-    })
-    .join("");
-
-  const areas = [
-    {
-      title: "Enterprise SaaS & Multi-Tenant Architecture",
-      desc: "High-availability backends, PostgreSQL 18 RLS & scalable APIs.",
-      color: t.emerald,
-    },
-    {
-      title: "Applied AI & Autonomous Operations",
-      desc: "Production LLM workflows, MCP/ACP tooling & intelligent automation.",
-      color: t.indigo,
-    },
-    {
-      title: "GovTech & Regulated Systems",
-      desc: "Compliance-ready data pipelines, distributed queues & auditability.",
-      color: t.steel,
-    },
-    {
-      title: "Aerospace & Geospatial Engineering",
-      desc: "3D terrain modeling & lunar mission prototyping (NASA Space Apps 2026).",
-      color: t.amber,
-    },
-  ];
-
-  const areaNodes = areas
-    .map((a, i) => {
-      const y = 92 + i * 53;
-      return `
-      <g transform="translate(644, ${y})">
-        <rect x="0" y="0" width="527" height="44" rx="10" fill="${t.rowCard}" stroke="${t.border}" stroke-width="1"/>
-        <rect x="0" y="10" width="3" height="24" rx="1.5" fill="${a.color}"/>
-        <text x="16" y="19" class="sans" font-size="13" font-weight="700" fill="${t.text}">${esc(a.title)}</text>
-        <text x="16" y="34.5" class="sans" font-size="11.5" fill="${t.textMuted}">${esc(a.desc)}</text>
+      <g transform="translate(24, ${y})">
+        <circle cx="6" cy="9" r="5" fill="${l.color}"/>
+        <text x="20" y="14" class="sans" font-size="14.5" font-weight="700" fill="${t.textSoft}">${esc(l.name)}</text>
+        <rect x="130" y="4" width="${trackW}" height="10" rx="5" fill="${t.track}"/>
+        <rect x="130" y="4" width="${fillW}" height="10" rx="5" fill="${l.color}"/>
+        <text x="372" y="14" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="${t.text}">${l.percentage.toFixed(1)}%</text>
       </g>`;
     })
     .join("");
 
   return svgWrapper({
-    width: 1200,
-    height: 320,
-    title: `Codebase Telemetry & Executive Practice Areas (${mode})`,
+    width: 420,
+    height: 326,
+    title: `Codebase Languages (${mode})`,
     defs: `
-      <linearGradient id="capCard-${mode}" x1="0" y1="0" x2="0" y2="320" gradientUnits="userSpaceOnUse">
+      <linearGradient id="clBg-${mode}" x1="0" y1="0" x2="0" y2="326" gradientUnits="userSpaceOnUse">
         <stop offset="0%" stop-color="${t.surface}"/>
-        <stop offset="100%" stop-color="${t.surfaceGradEnd}"/>
+        <stop offset="100%" stop-color="${t.surfaceEnd}"/>
       </linearGradient>
-      <clipPath id="capStack-${mode}">
-        <rect x="${barX}" y="${barY}" width="${barW}" height="12" rx="6"/>
+      <clipPath id="clStack-${mode}">
+        <rect x="${barX}" y="${barY}" width="${barW}" height="14" rx="7"/>
       </clipPath>
     `,
     body: `
-      <!-- Left Card: Languages -->
-      <rect x="1" y="42" width="583" height="276" rx="14" fill="url(#capCard-${mode})" stroke="${t.border}" stroke-width="1.2"/>
-      <text x="4" y="23" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.3" fill="${t.textMuted}">02 // CODEBASE TELEMETRY</text>
-      <line x1="230" y1="19" x2="582" y2="19" stroke="${t.border}" stroke-width="1"/>
+      <rect x="1" y="1" width="418" height="324" rx="16" fill="url(#clBg-${mode})" stroke="${t.borderStrong}" stroke-width="1.3"/>
+      <text x="24" y="38" class="mono" font-size="13.5" font-weight="700" letter-spacing="0.4" fill="${t.sky}">02 // LANGUAGES</text>
+      <rect x="304" y="19" width="92" height="26" rx="7" fill="${t.skySoft}" stroke="${t.skyBorder}" stroke-width="1"/>
+      <text x="350" y="36" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="${t.sky}">${m.reposAnalyzed} REPOS</text>
 
-      <text x="28" y="72" class="mono" font-size="10.2" font-weight="700" letter-spacing="1" fill="${t.steel}">PRIMARY ENGINEERING LANGUAGES</text>
-      <rect x="435" y="57" width="120" height="22" rx="6" fill="${t.steelSoft}" stroke="${t.steelBorder}" stroke-width="0.9"/>
-      <text x="495" y="71.5" text-anchor="middle" class="mono" font-size="9.4" font-weight="700" fill="${t.steel}">${m.reposAnalyzed} REPOS</text>
-      <text x="28" y="96" class="sans" font-size="12.2" fill="${t.textMuted}">Byte-weighted across owned &amp; organization repositories</text>
+      <rect x="${barX}" y="${barY}" width="${barW}" height="14" rx="7" fill="${t.track}"/>
+      <g clip-path="url(#clStack-${mode})">${segs}</g>
 
-      <rect x="${barX}" y="${barY}" width="${barW}" height="12" rx="6" fill="${t.track}"/>
-      <g clip-path="url(#capStack-${mode})">${stackedSegs}</g>
-      ${langRows}
+      ${rows}
 
-      <!-- Right Card: Practice Areas -->
-      <rect x="616" y="42" width="583" height="276" rx="14" fill="url(#capCard-${mode})" stroke="${t.border}" stroke-width="1.2"/>
-      <text x="618" y="23" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.3" fill="${t.textMuted}">03 // EXECUTIVE PRACTICE AREAS</text>
-      <line x1="886" y1="19" x2="1196" y2="19" stroke="${t.border}" stroke-width="1"/>
-
-      <text x="644" y="72" class="mono" font-size="10.2" font-weight="700" letter-spacing="1" fill="${t.emerald}">DOMAINS &amp; ARCHITECTURAL FOCUS</text>
-      ${areaNodes}
+      <line x1="24" y1="288" x2="396" y2="288" stroke="${t.border}" stroke-width="1"/>
+      <text x="24" y="309" class="mono" font-size="11.8" font-weight="500" fill="${t.textMuted}">Byte-weighted · GitHub GraphQL API</text>
     `,
   });
 }
 
 // ---------------------------------------------------------------------------
-// 4. EXECUTIVE TECHNICAL STACK (1200 x 292)
+// 5. RESPONSIVE CARD: PRACTICE AREAS (420 x 326) -> width="400"
 // ---------------------------------------------------------------------------
-function renderStack(mode) {
+function renderCardPractice(mode) {
   const t = THEMES[mode];
-
-  const cols = [
-    {
-      num: "01",
-      title: "LANGUAGES",
-      accent: t.emerald,
-      soft: t.emeraldSoft,
-      border: t.emeraldBorder,
-      items: ["TypeScript & Node 24", "Rust 2024", "Go 1.26", "Python 3.13", "SQL / PLpgSQL", "Swift & Astro"],
-    },
-    {
-      num: "02",
-      title: "AI & DATA",
-      accent: t.indigo,
-      soft: t.indigoSoft,
-      border: t.indigoBorder,
-      items: ["LLM Orchestration", "MCP & ACP Protocols", "Multi-Agent Systems", "RAG & pgvector", "PyTorch & Burn", "Analytics & ML"],
-    },
-    {
-      num: "03",
-      title: "INFRASTRUCTURE",
-      accent: t.steel,
-      soft: t.steelSoft,
-      border: t.steelBorder,
-      items: ["PostgreSQL 18", "PostGIS & RLS", "Valkey & Redis", "Docker & Kubernetes", "Cloudflare Workers", "CI/CD & Observability"],
-    },
-    {
-      num: "04",
-      title: "PRODUCT & WEB",
-      accent: t.amber,
-      soft: t.amberSoft,
-      border: t.amberBorder,
-      items: ["React & Next.js", "Three.js & WebGL", "Enterprise Dashboards", "API & System Design", "E-Commerce & GovTech", "Design Systems"],
-    },
+  const areas = [
+    { title: "Enterprise SaaS Architecture", desc: "Multi-tenant backends & PG18 RLS", color: t.emerald },
+    { title: "Applied AI & Automation", desc: "Production LLMs, MCP/ACP & agents", color: t.indigo },
+    { title: "GovTech & Regulated Systems", desc: "Auditable pipelines & queues", color: t.sky },
+    { title: "Aerospace & Geospatial", desc: "3D lunar modeling (NASA 2026)", color: t.amber },
   ];
 
-  const colW = 282;
-  const gap = 24;
-
-  const colNodes = cols
-    .map((col, idx) => {
-      const cx = idx * (colW + gap);
-      const itemNodes = col.items
-        .map((item, j) => {
-          const iy = 72 + j * 25.5;
-          return `
-          <g transform="translate(20, ${iy.toFixed(1)})">
-            <rect x="0" y="3" width="6" height="6" rx="1.5" fill="${col.accent}"/>
-            <text x="16" y="10" class="sans" font-size="12.8" font-weight="500" fill="${t.textSoft}">${esc(item)}</text>
-          </g>`;
-        })
-        .join("");
-
+  const blocks = areas
+    .map((a, i) => {
+      const y = 60 + i * 62;
       return `
-      <g transform="translate(${cx}, 44)">
-        <rect x="0.5" y="0.5" width="${colW - 1}" height="240" rx="14" fill="url(#stkCard-${mode})" stroke="${t.border}" stroke-width="1.2"/>
-        <rect x="20" y="18" width="30" height="22" rx="6" fill="${col.soft}" stroke="${col.border}" stroke-width="0.9"/>
-        <text x="35" y="33" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="${col.accent}">${col.num}</text>
-        <text x="60" y="33" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="${t.text}">${esc(col.title)}</text>
-        <line x1="20" y1="54" x2="${colW - 20}" y2="54" stroke="${t.border}" stroke-width="1"/>
-        ${itemNodes}
+      <g transform="translate(24, ${y})">
+        <rect x="0" y="0" width="372" height="52" rx="10" fill="${t.rowCard}" stroke="${t.border}" stroke-width="1"/>
+        <rect x="0" y="10" width="4" height="32" rx="2" fill="${a.color}"/>
+        <text x="16" y="23" class="sans" font-size="14.5" font-weight="700" fill="${t.text}">${esc(a.title)}</text>
+        <text x="16" y="42" class="sans" font-size="13" font-weight="500" fill="${t.textMuted}">${esc(a.desc)}</text>
       </g>`;
     })
     .join("");
 
   return svgWrapper({
-    width: 1200,
-    height: 292,
-    title: `Executive Technical Stack Matrix (${mode})`,
+    width: 420,
+    height: 326,
+    title: `Executive Practice Areas (${mode})`,
     defs: `
-      <linearGradient id="stkCard-${mode}" x1="0" y1="0" x2="0" y2="240" gradientUnits="userSpaceOnUse">
+      <linearGradient id="cpBg-${mode}" x1="0" y1="0" x2="0" y2="326" gradientUnits="userSpaceOnUse">
         <stop offset="0%" stop-color="${t.surface}"/>
-        <stop offset="100%" stop-color="${t.surfaceGradEnd}"/>
+        <stop offset="100%" stop-color="${t.surfaceEnd}"/>
       </linearGradient>
     `,
     body: `
-      <text x="4" y="23" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.3" fill="${t.textMuted}">04 // EXECUTIVE TECHNICAL STACK</text>
-      <line x1="278" y1="19" x2="1010" y2="19" stroke="${t.border}" stroke-width="1"/>
-      <text x="1196" y="23" text-anchor="end" class="mono" font-size="10.2" fill="${t.textMuted}">END-TO-END ARCHITECTURE</text>
-      ${colNodes}
+      <rect x="1" y="1" width="418" height="324" rx="16" fill="url(#cpBg-${mode})" stroke="${t.borderStrong}" stroke-width="1.3"/>
+      <text x="24" y="38" class="mono" font-size="13.5" font-weight="700" letter-spacing="0.4" fill="${t.emerald}">03 // PRACTICE AREAS</text>
+      ${blocks}
     `,
   });
 }
 
 // ---------------------------------------------------------------------------
-// 5. EXECUTIVE FOOTER (1200 x 94)
+// 6 & 7. RESPONSIVE STACK CARDS (420 x 296) -> width="400"
+// ---------------------------------------------------------------------------
+function renderStackCard({ title, color, soft, border, badge, items, mode }) {
+  const t = THEMES[mode];
+  const rows = items
+    .map((item, i) => {
+      const y = 78 + i * 34;
+      return `
+      <g transform="translate(24, ${y})">
+        <rect x="0" y="3" width="8" height="8" rx="2" fill="${color}"/>
+        <text x="20" y="12" class="sans" font-size="15.5" font-weight="600" fill="${t.textSoft}">${esc(item)}</text>
+      </g>`;
+    })
+    .join("");
+
+  return svgWrapper({
+    width: 420,
+    height: 296,
+    title: `${title} (${mode})`,
+    defs: `
+      <linearGradient id="stBg-${badge}-${mode}" x1="0" y1="0" x2="0" y2="296" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="${t.surface}"/>
+        <stop offset="100%" stop-color="${t.surfaceEnd}"/>
+      </linearGradient>
+    `,
+    body: `
+      <rect x="1" y="1" width="418" height="294" rx="16" fill="url(#stBg-${badge}-${mode})" stroke="${t.borderStrong}" stroke-width="1.3"/>
+      <rect x="24" y="20" width="38" height="26" rx="7" fill="${soft}" stroke="${border}" stroke-width="1"/>
+      <text x="43" y="37.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="${color}">${esc(badge)}</text>
+      <text x="74" y="38" class="mono" font-size="14" font-weight="700" letter-spacing="0.4" fill="${t.text}">${esc(title)}</text>
+      <line x1="24" y1="60" x2="396" y2="60" stroke="${t.border}" stroke-width="1.2"/>
+      ${rows}
+    `,
+  });
+}
+
+// ---------------------------------------------------------------------------
+// 8. FOOTER (840 x 96)
 // ---------------------------------------------------------------------------
 function renderFooter(mode) {
   const t = THEMES[mode];
   return svgWrapper({
-    width: 1200,
-    height: 94,
+    width: 840,
+    height: 96,
     title: `Executive Profile Footer (${mode})`,
     defs: `
-      <linearGradient id="footLine-${mode}" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-        <stop offset="0%" stop-color="${t.emerald}"/>
-        <stop offset="50%" stop-color="${t.steel}"/>
+      <linearGradient id="fBar-${mode}" x1="0" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="${t.emeraldFill}"/>
+        <stop offset="50%" stop-color="${t.sky}"/>
         <stop offset="100%" stop-color="${t.indigo}"/>
       </linearGradient>
-      <clipPath id="footClip-${mode}">
-        <rect x="1" y="1" width="1198" height="92" rx="14"/>
+      <clipPath id="fClip-${mode}">
+        <rect x="1" y="1" width="838" height="94" rx="16"/>
       </clipPath>
     `,
     body: `
-      <g clip-path="url(#footClip-${mode})">
-        <rect x="0" y="0" width="1200" height="94" fill="${t.surface}"/>
-        <rect x="0" y="0" width="1200" height="2.5" fill="url(#footLine-${mode})"/>
-        <text x="600" y="40" text-anchor="middle" class="sans" font-size="14.5" font-weight="700" fill="${t.text}">Gustavo Mendes  ·  Founder &amp; Principal Systems Architect  ·  Uberlândia, MG — Brazil</text>
-        <text x="600" y="64" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="${t.textSoft}">Open to strategic partnerships, enterprise architecture advisory &amp; high-impact engineering collaborations</text>
+      <g clip-path="url(#fClip-${mode})">
+        <rect x="0" y="0" width="840" height="96" fill="${t.surface}"/>
+        <rect x="0" y="0" width="840" height="3" fill="url(#fBar-${mode})"/>
+        <text x="420" y="42" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="${t.text}">Gustavo Mendes · Founder &amp; Principal Systems Architect · Brazil</text>
+        <text x="420" y="68" text-anchor="middle" class="sans" font-size="13.5" font-weight="500" fill="${t.textMuted}">Strategic partnerships · Enterprise architecture · High-impact engineering</text>
       </g>
-      <rect x="1" y="1" width="1198" height="92" rx="14" stroke="${t.border}" stroke-width="1"/>
+      <rect x="1" y="1" width="838" height="94" rx="16" stroke="${t.borderStrong}" stroke-width="1.2"/>
     `,
   });
 }
 
 // ---------------------------------------------------------------------------
-// VALIDATION (camo.githubusercontent.com & XML safety)
+// VALIDATION
 // ---------------------------------------------------------------------------
 function validateSvg(name, content) {
   const errors = [];
@@ -692,12 +603,90 @@ function main() {
   const outputs = [
     ["hero-dark.svg", renderHero(metrics, "dark")],
     ["hero-light.svg", renderHero(metrics, "light")],
-    ["annual-report-dark.svg", renderAnnualReport(metrics, "dark")],
-    ["annual-report-light.svg", renderAnnualReport(metrics, "light")],
-    ["capabilities-dark.svg", renderCapabilities(metrics, "dark")],
-    ["capabilities-light.svg", renderCapabilities(metrics, "light")],
-    ["stack-dark.svg", renderStack("dark")],
-    ["stack-light.svg", renderStack("light")],
+    ["annual-kpis-dark.svg", renderAnnualKpis(metrics, "dark")],
+    ["annual-kpis-light.svg", renderAnnualKpis(metrics, "light")],
+    ["annual-charts-dark.svg", renderAnnualCharts(metrics, "dark")],
+    ["annual-charts-light.svg", renderAnnualCharts(metrics, "light")],
+    ["card-languages-dark.svg", renderCardLanguages(metrics, "dark")],
+    ["card-languages-light.svg", renderCardLanguages(metrics, "light")],
+    ["card-practice-dark.svg", renderCardPractice("dark")],
+    ["card-practice-light.svg", renderCardPractice("light")],
+    [
+      "card-stack-core-dark.svg",
+      renderStackCard({
+        mode: "dark",
+        badge: "04",
+        title: "LANGUAGES & AI",
+        color: THEMES.dark.indigo,
+        soft: THEMES.dark.indigoSoft,
+        border: THEMES.dark.indigoBorder,
+        items: [
+          "TypeScript & Node 24",
+          "Rust 2024 & Go 1.26",
+          "Python 3.13 & SQL / PLpgSQL",
+          "LLM Orchestration & MCP / ACP",
+          "Multi-Agent Systems & RAG",
+          "PyTorch, Burn & Analytics",
+        ],
+      }),
+    ],
+    [
+      "card-stack-core-light.svg",
+      renderStackCard({
+        mode: "light",
+        badge: "04",
+        title: "LANGUAGES & AI",
+        color: THEMES.light.indigo,
+        soft: THEMES.light.indigoSoft,
+        border: THEMES.light.indigoBorder,
+        items: [
+          "TypeScript & Node 24",
+          "Rust 2024 & Go 1.26",
+          "Python 3.13 & SQL / PLpgSQL",
+          "LLM Orchestration & MCP / ACP",
+          "Multi-Agent Systems & RAG",
+          "PyTorch, Burn & Analytics",
+        ],
+      }),
+    ],
+    [
+      "card-stack-infra-dark.svg",
+      renderStackCard({
+        mode: "dark",
+        badge: "05",
+        title: "CLOUD, DATA & WEB",
+        color: THEMES.dark.amber,
+        soft: THEMES.dark.amberSoft,
+        border: THEMES.dark.amberBorder,
+        items: [
+          "PostgreSQL 18 · PostGIS · RLS",
+          "Valkey & Redis",
+          "Docker & Kubernetes",
+          "Cloudflare Workers & CI/CD",
+          "React, Next.js & Astro",
+          "Three.js, WebGL & Design Systems",
+        ],
+      }),
+    ],
+    [
+      "card-stack-infra-light.svg",
+      renderStackCard({
+        mode: "light",
+        badge: "05",
+        title: "CLOUD, DATA & WEB",
+        color: THEMES.light.amber,
+        soft: THEMES.light.amberSoft,
+        border: THEMES.light.amberBorder,
+        items: [
+          "PostgreSQL 18 · PostGIS · RLS",
+          "Valkey & Redis",
+          "Docker & Kubernetes",
+          "Cloudflare Workers & CI/CD",
+          "React, Next.js & Astro",
+          "Three.js, WebGL & Design Systems",
+        ],
+      }),
+    ],
     ["footer-dark.svg", renderFooter("dark")],
     ["footer-light.svg", renderFooter("light")],
   ];
@@ -707,7 +696,7 @@ function main() {
     fs.writeFileSync(path.join(ASSETS_DIR, filename), svg, "utf8");
   }
 
-  console.log(`[generate-assets] Generated and validated ${outputs.length} executive pure vector SVGs in assets/.`);
+  console.log(`[generate-assets] Generated and validated ${outputs.length} mobile-first executive SVGs in assets/.`);
 }
 
 main();
