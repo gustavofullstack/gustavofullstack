@@ -62,7 +62,7 @@
           <line x1="22" y1="42" x2="366" y2="42" stroke="#E2E8F0" stroke-width="1"/>
           
       <text x="22" y="66" class="mono" font-size="10.8" font-weight="600" fill="#475569">2026 Output</text>
-      <text x="366" y="66" text-anchor="end" class="sans" font-size="12.5" font-weight="600" fill="#059669">14,400 contributions</text>
+      <text x="366" y="66" text-anchor="end" class="sans" font-size="12.5" font-weight="600" fill="#059669">14,401 contributions</text>
       <line x1="22" y1="82" x2="366" y2="82" stroke="#E2E8F0" stroke-width="1"/>
       <text x="22" y="104" class="mono" font-size="10.8" font-weight="600" fill="#475569">Consistency</text>
       <text x="366" y="104" text-anchor="end" class="sans" font-size="12.5" font-weight="600" fill="#0F172A">213d streak · 245 active days</text>
