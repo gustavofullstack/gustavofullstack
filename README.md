@@ -2,9 +2,9 @@
 
 <a href="https://triqhub.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="Gustavo Mendes (@gustavofullstack) — Founder @ TriQHub · Principal Systems & AI Architect" src="./assets/hero-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=2" />
+    <img alt="Gustavo Mendes (@gustavofullstack) — Founder @ TriQHub · Principal Systems & AI Architect" src="./assets/hero-dark.svg?v=2" width="100%" />
   </picture>
 </a>
 
@@ -21,18 +21,18 @@
 
 <!-- ENGINEERING TELEMETRY -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg" />
-  <img alt="Engineering Velocity & Codebase Telemetry" src="./assets/telemetry-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg?v=2" />
+  <img alt="Engineering Velocity & Codebase Telemetry" src="./assets/telemetry-dark.svg?v=2" width="100%" />
 </picture>
 
 <br /><br />
 
 <!-- FLAGSHIP ECOSYSTEM -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/ecosystem-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/ecosystem-light.svg" />
-  <img alt="Flagship Architecture & Systems Ecosystem" src="./assets/ecosystem-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ecosystem-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/ecosystem-light.svg?v=2" />
+  <img alt="Flagship Architecture & Systems Ecosystem" src="./assets/ecosystem-dark.svg?v=2" width="100%" />
 </picture>
 
 <br />
@@ -48,18 +48,18 @@
 
 <!-- TECH RADAR -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/radar-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/radar-light.svg" />
-  <img alt="Tech Radar & Architecture Matrix" src="./assets/radar-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/radar-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/radar-light.svg?v=2" />
+  <img alt="Tech Radar & Architecture Matrix" src="./assets/radar-dark.svg?v=2" width="100%" />
 </picture>
 
 <br /><br />
 
 <!-- SYSTEM SPEC TERMINAL -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg" />
-  <img alt="System Spec Terminal" src="./assets/terminal-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg?v=2" />
+  <img alt="System Spec Terminal" src="./assets/terminal-dark.svg?v=2" width="100%" />
 </picture>
 
 <br /><br />
@@ -71,15 +71,15 @@
   <img alt="GitHub Contribution Grid Snake" src="https://raw.githubusercontent.com/gustavofullstack/gustavofullstack/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
 
-<sub>Public contribution grid animation · See verified public + private velocity (14,395+ in 2026) in the telemetry panel above and the native GitHub graph below.</sub>
+<sub><i>Public grid animation · Verified public + private telemetry (14,395+ in 2026) above &amp; native graph below.</i></sub>
 
 <br /><br />
 
 <!-- FOOTER -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-  <img alt="Engineered in Brazil — @gustavofullstack" src="./assets/footer-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg?v=2" />
+  <img alt="Engineered in Brazil — @gustavofullstack" src="./assets/footer-dark.svg?v=2" width="100%" />
 </picture>
 
 </div>
