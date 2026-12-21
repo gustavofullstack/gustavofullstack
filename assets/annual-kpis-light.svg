@@ -21,15 +21,15 @@
         <rect x="0" y="0" width="268" height="116" rx="14" fill="url(#kBg-light)" stroke="#94A3B8" stroke-width="1.2"/>
         <rect x="20" y="16" width="32" height="4" rx="2" fill="#047857"/>
         <text x="20" y="39" class="mono" font-size="12" font-weight="700" letter-spacing="0.4" fill="#334155">TOTAL CONTRIBUTIONS</text>
-        <text x="20" y="79" class="sans" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#047857">14,402</text>
+        <text x="20" y="79" class="sans" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#047857">14,403</text>
         <text x="20" y="102" class="sans" font-size="13.5" font-weight="600" fill="#1E293B">FY 2026 YTD</text>
       </g>
       <g transform="translate(286, 46)">
         <rect x="0" y="0" width="268" height="116" rx="14" fill="url(#kBg-light)" stroke="#94A3B8" stroke-width="1.2"/>
         <rect x="20" y="16" width="32" height="4" rx="2" fill="#0F172A"/>
         <text x="20" y="39" class="mono" font-size="12" font-weight="700" letter-spacing="0.4" fill="#334155">COMMITS &amp; CODE</text>
-        <text x="20" y="79" class="sans" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#0F172A">13,934</text>
-        <text x="20" y="102" class="sans" font-size="13.5" font-weight="600" fill="#1E293B">733 pub · 13.2k priv</text>
+        <text x="20" y="79" class="sans" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#0F172A">13,935</text>
+        <text x="20" y="102" class="sans" font-size="13.5" font-weight="600" fill="#1E293B">734 pub · 13.2k priv</text>
       </g>
       <g transform="translate(570, 46)">
         <rect x="0" y="0" width="268" height="116" rx="14" fill="url(#kBg-light)" stroke="#94A3B8" stroke-width="1.2"/>
