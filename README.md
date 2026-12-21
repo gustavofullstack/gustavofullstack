@@ -20,9 +20,9 @@
 
 <!-- ANNUAL ENGINEERING ACTIVITY & COMMIT REPORT -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gustavofullstack/gustavofullstack/main/assets/annual-report-dark.svg?v=3" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gustavofullstack/gustavofullstack/main/assets/annual-report-light.svg?v=3" />
-  <img alt="Annual Engineering Activity & Commit Report (2026)" src="https://raw.githubusercontent.com/gustavofullstack/gustavofullstack/main/assets/annual-report-dark.svg?v=3" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gustavofullstack/gustavofullstack/main/assets/annual-report-dark.svg?v=4" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gustavofullstack/gustavofullstack/main/assets/annual-report-light.svg?v=4" />
+  <img alt="Annual Engineering Activity & Commit Report (2026)" src="https://raw.githubusercontent.com/gustavofullstack/gustavofullstack/main/assets/annual-report-dark.svg?v=4" width="100%" />
 </picture>
 
 <br /><br />

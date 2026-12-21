@@ -264,11 +264,11 @@ function renderAnnualReport(m, mode) {
     })
     .join("");
 
-  // Monthly Bar Chart (12 bars, y=136..292, height=156)
+  // Monthly Bar Chart (12 bars, y=136..296, height=160)
   const maxMonthVal = Math.max(...monthly.map((x) => x.total), 1);
   const chartX = 34;
-  const chartBaseY = 258;
-  const maxBarH = 74;
+  const chartBaseY = 266;
+  const maxBarH = 62;
   const slotW = (1198 - 68) / 12; // ~94.16px
   const barW = 46;
 
@@ -348,7 +348,7 @@ function renderAnnualReport(m, mode) {
     .join("");
 
   const legendBoxes = t.heat
-    .map((col, idx) => `<rect x="${1068 + idx * 16}" y="324" width="12" height="12" rx="2.5" fill="${col}"/>`)
+    .map((col, idx) => `<rect x="${1068 + idx * 16}" y="328" width="12" height="12" rx="2.5" fill="${col}"/>`)
     .join("");
 
   // Day-of-week labels
@@ -372,7 +372,7 @@ function renderAnnualReport(m, mode) {
 
   return svgWrapper({
     width: 1200,
-    height: 508,
+    height: 516,
     title: `Annual Engineering Activity & Commit Report ${m.year} (${mode})`,
     defs: `
       <linearGradient id="arCard-${mode}" x1="0" y1="0" x2="0" y2="100%" gradientUnits="objectBoundingBox">
@@ -399,25 +399,25 @@ function renderAnnualReport(m, mode) {
       ${kpiCards}
 
       <!-- Monthly Bar Chart Card -->
-      <rect x="1" y="136" width="1198" height="156" rx="14" fill="url(#arCard-${mode})" stroke="${t.border}" stroke-width="1.2"/>
+      <rect x="1" y="136" width="1198" height="160" rx="14" fill="url(#arCard-${mode})" stroke="${t.border}" stroke-width="1.2"/>
       <text x="26" y="162" class="mono" font-size="10.2" font-weight="700" letter-spacing="1" fill="${t.steel}">MONTHLY DELIVERY VOLUME (JAN – DEC ${m.year})</text>
       <text x="1174" y="162" text-anchor="end" class="mono" font-size="10.2" font-weight="600" fill="${t.textSoft}">Peak: ${esc(peakMonth.month)} (${fmtNum(peakMonth.total)})  ·  Avg active month: ${fmtNum(avgActiveMonth)}/mo</text>
-      <line x1="34" y1="258" x2="1166" y2="258" stroke="${t.borderStrong}" stroke-width="1"/>
+      <line x1="34" y1="266" x2="1166" y2="266" stroke="${t.borderStrong}" stroke-width="1"/>
       ${barsSvg}
 
       <!-- Annual Contribution Heatmap Card -->
-      <rect x="1" y="308" width="1198" height="198" rx="14" fill="url(#arCard-${mode})" stroke="${t.border}" stroke-width="1.2"/>
-      <text x="26" y="334" class="mono" font-size="10.2" font-weight="700" letter-spacing="1" fill="${t.emerald}">ANNUAL CONTRIBUTION MATRIX (${weeks.length} WEEKS · PUBLIC + PRIVATE)</text>
-      <text x="1058" y="334" text-anchor="end" class="mono" font-size="9.8" fill="${t.textMuted}">Less</text>
+      <rect x="1" y="312" width="1198" height="202" rx="14" fill="url(#arCard-${mode})" stroke="${t.border}" stroke-width="1.2"/>
+      <text x="26" y="338" class="mono" font-size="10.2" font-weight="700" letter-spacing="1" fill="${t.emerald}">ANNUAL CONTRIBUTION MATRIX (${weeks.length} WEEKS · PUBLIC + PRIVATE)</text>
+      <text x="1058" y="338" text-anchor="end" class="mono" font-size="9.8" fill="${t.textMuted}">Less</text>
       ${legendBoxes}
-      <text x="1152" y="334" class="mono" font-size="9.8" fill="${t.textMuted}">More</text>
+      <text x="1152" y="338" class="mono" font-size="9.8" fill="${t.textMuted}">More</text>
 
       ${heatMonthSvg}
       ${dayLabels}
       ${heatCellsSvg}
 
-      <text x="26" y="492" class="mono" font-size="10" fill="${t.textSoft}">Annual History:  ${esc(histStr)}</text>
-      <text x="1174" y="492" text-anchor="end" class="mono" font-size="10" fill="${t.textMuted}">Source: GitHub GraphQL API  ·  Updated ${esc(m.updatedAt)}</text>
+      <text x="26" y="502" class="mono" font-size="10" fill="${t.textSoft}">Annual History:  ${esc(histStr)}</text>
+      <text x="1174" y="502" text-anchor="end" class="mono" font-size="10" fill="${t.textMuted}">Source: GitHub GraphQL API  ·  Updated ${esc(m.updatedAt)}</text>
     `,
   });
 }
