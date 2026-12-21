@@ -7,7 +7,7 @@
   "publicRepos": 1,
   "followers": 1,
   "following": 3,
-  "reposAnalyzed": 17,
+  "reposAnalyzed": 18,
   "contributions": {
     "total": 14395,
     "publicCommits": 726,
@@ -85,7 +85,7 @@
     },
     {
       "name": "JavaScript",
-      "bytes": 12092770,
+      "bytes": 12142352,
       "percentage": 11.5,
       "color": "#F1E05A"
     },

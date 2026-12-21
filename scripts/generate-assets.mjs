@@ -288,15 +288,15 @@ function renderHero(m, mode) {
           <text x="990" y="164" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="${t.emerald}">GM</text>
 
           <!-- Coordinates Tag -->
-          <rect x="916" y="246" width="148" height="24" rx="6" fill="${t.chipBg}" stroke="${t.border}" stroke-width="1"/>
-          <text x="990" y="262" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="0.8" fill="${t.textMuted}">18.9186°S · 48.2772°W</text>
+          <rect x="908" y="246" width="164" height="26" rx="6" fill="${t.chipBg}" stroke="${t.borderStrong}" stroke-width="1"/>
+          <text x="990" y="263" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="${t.textSoft}">18.9186°S · 48.2772°W</text>
         </g>
 
         <!-- Status Badge -->
-        <g transform="translate(48, 44)">
-          <rect x="0" y="0" width="442" height="28" rx="14" fill="${t.emeraldSoft}" stroke="${t.emeraldBorder}" stroke-width="1"/>
-          <circle class="pulse" cx="17" cy="14" r="4" fill="${t.emerald}"/>
-          <text x="30" y="18" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="${t.emerald}">ONLINE · ARCHITECTING AUTONOMOUS SYSTEMS · BR</text>
+        <g transform="translate(48, 42)">
+          <rect x="0" y="0" width="468" height="30" rx="15" fill="${t.emeraldSoft}" stroke="${t.emeraldBorder}" stroke-width="1"/>
+          <circle class="pulse" cx="17" cy="15" r="4" fill="${t.emerald}"/>
+          <text x="30" y="19.5" class="mono" font-size="11.2" font-weight="600" letter-spacing="0.7" fill="${t.emerald}">ONLINE · ARCHITECTING AUTONOMOUS SYSTEMS · BR</text>
         </g>
 
         <!-- Display Name and Handle -->
@@ -374,7 +374,7 @@ function renderTelemetry(m, mode) {
       <g transform="translate(${mx}, 116)">
         <rect x="0" y="0" width="124" height="44" rx="10" fill="${t.chipBg}" stroke="${t.border}" stroke-width="1"/>
         <text x="12" y="20" class="mono" font-size="15.5" font-weight="700" fill="${k.color}">${esc(k.val)}</text>
-        <text x="12" y="35" class="mono" font-size="9" font-weight="600" letter-spacing="0.6" fill="${t.textDim}">${esc(k.label)}</text>
+        <text x="12" y="35" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.5" fill="${t.textMuted}">${esc(k.label)}</text>
       </g>`;
     })
     .join("");
@@ -422,8 +422,8 @@ function renderTelemetry(m, mode) {
 
       <!-- Hero KPI -->
       <text x="28" y="92" class="sans" font-size="48" font-weight="800" letter-spacing="-1.6" fill="${t.text}">${fmtNum(c.total)}</text>
-      <text x="218" y="75" class="sans" font-size="13.5" font-weight="600" fill="${t.textSoft}">Total Contributions</text>
-      <text x="218" y="93" class="mono" font-size="11" fill="${t.textDim}">${fmtNum(c.publicCommits)} public · ${fmtNum(c.restricted)} private · ${fmtNum(c.issues)} issues</text>
+      <text x="218" y="74" class="sans" font-size="14" font-weight="600" fill="${t.text}">Total Contributions</text>
+      <text x="218" y="93" class="mono" font-size="11.2" fill="${t.textSoft}">${fmtNum(c.publicCommits)} public · ${fmtNum(c.restricted)} private · ${fmtNum(c.issues)} issues</text>
 
       <!-- 4 Mini KPIs -->
       ${miniNodes}
@@ -439,17 +439,17 @@ function renderTelemetry(m, mode) {
       <circle class="sp-pulse" cx="${peak.x}" cy="${peak.y}" r="8" fill="${t.emerald}" fill-opacity="0.25"/>
       <circle cx="${peak.x}" cy="${peak.y}" r="3.6" fill="${t.emerald}" stroke="${t.canvas}" stroke-width="1.5"/>
 
-      <text x="28" y="274" class="mono" font-size="10" fill="${t.textDim}">WEEKLY ACTIVITY CURVE (${sparkData.length}w)</text>
-      <text x="556" y="274" text-anchor="end" class="mono" font-size="10" font-weight="600" fill="${t.emerald}">Peak week: ${fmtNum(maxVal)} contribs</text>
-      <text x="28" y="292" class="mono" font-size="9.5" fill="${t.textDim}">${esc(scopeBadge)} · Updated ${esc(m.updatedAt)}</text>
+      <text x="28" y="274" class="mono" font-size="10.5" fill="${t.textMuted}">WEEKLY ACTIVITY CURVE (${sparkData.length}w)</text>
+      <text x="556" y="274" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="${t.emerald}">Peak week: ${fmtNum(maxVal)} contribs</text>
+      <text x="28" y="293" class="mono" font-size="10" fill="${t.textMuted}">${esc(scopeBadge)} · Updated ${esc(m.updatedAt)}</text>
 
       <!-- RIGHT CARD: CODEBASE TELEMETRY -->
       <rect x="616" y="1" width="583" height="308" rx="18" fill="url(#cardBg-${mode})" stroke="${t.border}" stroke-width="1.2"/>
       <text x="644" y="34" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="${t.sky}">PRODUCTION CODEBASE TELEMETRY</text>
-      <rect x="1064" y="19" width="108" height="22" rx="6" fill="${t.skySoft}" stroke="${t.skyBorder}" stroke-width="0.9"/>
-      <text x="1118" y="33.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="${t.sky}">${m.reposAnalyzed} REPOS</text>
+      <rect x="1044" y="19" width="128" height="22" rx="6" fill="${t.skySoft}" stroke="${t.skyBorder}" stroke-width="0.9"/>
+      <text x="1108" y="33.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="${t.sky}">${m.reposAnalyzed} ANALYZED</text>
 
-      <text x="644" y="61" class="sans" font-size="13" font-weight="500" fill="${t.textMuted}">Byte-weighted primary engineering languages across owned &amp; org repositories</text>
+      <text x="644" y="61" class="sans" font-size="13" font-weight="500" fill="${t.textSoft}">Byte-weighted primary languages across owned &amp; org repositories</text>
 
       <!-- Stacked Bar -->
       <rect x="${barX}" y="${barY}" width="${barW}" height="12" rx="6" fill="${t.track}"/>
@@ -460,8 +460,8 @@ function renderTelemetry(m, mode) {
 
       <!-- Footer Note -->
       <line x1="644" y1="274" x2="1172" y2="274" stroke="${t.border}" stroke-width="1"/>
-      <text x="644" y="292" class="mono" font-size="9.5" fill="${t.textDim}">Excludes notebooks &amp; markup · Source: GitHub GraphQL API</text>
-      <text x="1172" y="292" text-anchor="end" class="mono" font-size="9.5" font-weight="600" fill="${t.textMuted}">Rust · Go · TS · Python</text>
+      <text x="644" y="293" class="mono" font-size="10" fill="${t.textMuted}">Excludes notebooks &amp; markup · Source: GitHub GraphQL API</text>
+      <text x="1172" y="293" text-anchor="end" class="mono" font-size="10" font-weight="600" fill="${t.textSoft}">Rust · Go · TS · Python</text>
     `,
   });
 }
@@ -637,18 +637,18 @@ function renderRadar(mode) {
       const cx = idx * (colW + gap);
       const itemNodes = col.items
         .map((item, j) => {
-          const iy = 72 + j * 26;
+          const iy = 72 + j * 25.5;
           return `
-          <g transform="translate(20, ${iy})">
+          <g transform="translate(20, ${iy.toFixed(1)})">
             <rect x="0" y="3" width="6" height="6" rx="1.5" fill="${col.accent}"/>
-            <text x="16" y="10" class="sans" font-size="12.6" font-weight="500" fill="${t.textSoft}">${esc(item)}</text>
+            <text x="16" y="10" class="sans" font-size="13" font-weight="500" fill="${t.textSoft}">${esc(item)}</text>
           </g>`;
         })
         .join("");
 
       return `
       <g transform="translate(${cx}, 44)">
-        <rect x="0.5" y="0.5" width="${colW - 1}" height="202" rx="16" fill="url(#radCard-${mode})" stroke="${t.border}" stroke-width="1.2"/>
+        <rect x="0.5" y="0.5" width="${colW - 1}" height="240" rx="16" fill="url(#radCard-${mode})" stroke="${t.border}" stroke-width="1.2"/>
         <rect x="20" y="18" width="30" height="22" rx="6" fill="${col.soft}" stroke="${col.border}" stroke-width="0.9"/>
         <text x="35" y="33" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="${col.accent}">${col.num}</text>
         <text x="60" y="33" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="${t.text}">${esc(col.title)}</text>
@@ -660,10 +660,10 @@ function renderRadar(mode) {
 
   return svgWrapper({
     width: 1200,
-    height: 250,
+    height: 292,
     title: `Technical Radar & Architecture Matrix (${mode})`,
     defs: `
-      <linearGradient id="radCard-${mode}" x1="0" y1="0" x2="0" y2="202" gradientUnits="userSpaceOnUse">
+      <linearGradient id="radCard-${mode}" x1="0" y1="0" x2="0" y2="240" gradientUnits="userSpaceOnUse">
         <stop offset="0%" stop-color="${t.surface}"/>
         <stop offset="100%" stop-color="${t.surfaceGradEnd}"/>
       </linearGradient>
@@ -684,12 +684,12 @@ function renderTerminal(mode) {
   const t = THEMES[mode];
 
   const rows = [
-    { key: "role", val: "Founder @ TriQHub  |  Computer & Software Engineer", color: t.emerald },
+    { key: "role", val: "Founder @ TriQHub  |  Principal Systems & AI Architect", color: t.emerald },
     { key: "focus", val: "Autonomous Agentic Platforms, Distributed Systems, GovTech & Space Tech", color: t.textSoft },
-    { key: "domains", val: "SaaS Multi-Tenant · AI Commerce (sampapods.com) · HealthTech · LegalTech", color: t.textSoft },
+    { key: "domains", val: "SaaS Multi-Tenant · AI Commerce · HealthTech · LegalTech", color: t.textSoft },
     { key: "missions", val: "TriQHub Core  ·  KHAOS AI  ·  BRASPACE MoonProof (NASA Space Apps 2026)", color: t.amber },
     { key: "ethos", val: "Ship fast, engineer for scale, automate everything that repeats.", color: t.sky },
-    { key: "location", val: "Uberlândia, Minas Gerais — Brazil  (UTC-3)", color: t.textMuted },
+    { key: "location", val: "Uberlândia, Minas Gerais — Brazil  (UTC-3)", color: t.textSoft },
   ];
 
   const rowNodes = rows
@@ -747,13 +747,13 @@ function renderTerminal(mode) {
 }
 
 // ---------------------------------------------------------------------------
-// 6. FOOTER WAVES (1200 x 100)
+// 6. FOOTER WAVES (1200 x 112)
 // ---------------------------------------------------------------------------
 function renderFooter(mode) {
   const t = THEMES[mode];
   return svgWrapper({
     width: 1200,
-    height: 100,
+    height: 112,
     title: `Profile Footer — Engineered in Brazil (${mode})`,
     defs: `
       <linearGradient id="wave1-${mode}" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
@@ -767,18 +767,18 @@ function renderFooter(mode) {
         <stop offset="100%" stop-color="${t.sky}" stop-opacity="${t.waveOp2}"/>
       </linearGradient>
       <clipPath id="footClip-${mode}">
-        <rect x="1" y="1" width="1198" height="98" rx="16"/>
+        <rect x="1" y="1" width="1198" height="110" rx="16"/>
       </clipPath>
     `,
     body: `
       <g clip-path="url(#footClip-${mode})">
-        <rect x="0" y="0" width="1200" height="100" fill="${t.surface}"/>
-        <path d="M0 58 Q 220 28 450 58 T 900 54 T 1200 44 V 100 H 0 Z" fill="url(#wave1-${mode})"/>
-        <path d="M0 70 Q 260 46 540 68 T 1020 62 T 1200 58 V 100 H 0 Z" fill="url(#wave2-${mode})"/>
-        <text x="600" y="42" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="${t.text}">Engineered in Brazil · Building autonomous systems from Uberlândia to the Lunar South Pole</text>
-        <text x="600" y="66" text-anchor="middle" class="mono" font-size="10.5" fill="${t.textMuted}">@gustavofullstack  ·  TriQHub  ·  BRASPACE  ·  Pure SVG Telemetry Engine</text>
+        <rect x="0" y="0" width="1200" height="112" fill="${t.surface}"/>
+        <path d="M0 78 Q 220 56 450 80 T 900 76 T 1200 68 V 112 H 0 Z" fill="url(#wave1-${mode})"/>
+        <path d="M0 90 Q 260 72 540 90 T 1020 84 T 1200 82 V 112 H 0 Z" fill="url(#wave2-${mode})"/>
+        <text x="600" y="38" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="${t.text}">Engineered in Brazil · Building autonomous systems from Uberlândia to the Lunar South Pole</text>
+        <text x="600" y="62" text-anchor="middle" class="mono" font-size="12" font-weight="500" fill="${t.textSoft}">@gustavofullstack  ·  TriQHub  ·  BRASPACE  ·  Pure SVG Telemetry Engine</text>
       </g>
-      <rect x="1" y="1" width="1198" height="98" rx="16" stroke="${t.border}" stroke-width="1"/>
+      <rect x="1" y="1" width="1198" height="110" rx="16" stroke="${t.border}" stroke-width="1"/>
     `,
   });
 }

@@ -11,8 +11,8 @@
 <br /><br />
 
 <a href="https://triqhub.com"><img src="https://img.shields.io/badge/TriQHub-0F172A?style=for-the-badge&logo=vercel&logoColor=10B981" alt="TriQHub" /></a>&nbsp;
-<a href="https://braspace-moonproof.almeida-me.workers.dev/moonproof/"><img src="https://img.shields.io/badge/MoonProof_Live_Demo-0F172A?style=for-the-badge&logo=nasa&logoColor=F59E0B" alt="MoonProof Live Demo" /></a>&nbsp;
-<a href="https://github.com/Braspace/Braspace"><img src="https://img.shields.io/badge/BRASPACE_Repo-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="BRASPACE Repo" /></a>&nbsp;
+<a href="https://braspace-moonproof.almeida-me.workers.dev/moonproof/"><img src="https://img.shields.io/badge/MoonProof_Demo-0F172A?style=for-the-badge&logo=nasa&logoColor=F59E0B" alt="MoonProof Demo" /></a>&nbsp;
+<a href="https://github.com/Braspace/Braspace"><img src="https://img.shields.io/badge/BRASPACE-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="BRASPACE" /></a>&nbsp;
 <a href="mailto:gustavomar.fullstack@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=10B981" alt="Email" /></a>&nbsp;
 <a href="https://wa.me/5534992800250"><img src="https://img.shields.io/badge/WhatsApp-0F172A?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="WhatsApp" /></a>&nbsp;
 <a href="https://www.instagram.com/gustavo_edc/"><img src="https://img.shields.io/badge/Instagram-0F172A?style=for-the-badge&logo=instagram&logoColor=E1306C" alt="Instagram" /></a>
@@ -37,12 +37,12 @@
 
 <br />
 
-| System | Domain | Stack | Live / Source |
-| :--- | :--- | :--- | :--- |
-| **TriQHub** | SaaS Multi-Tenant &amp; Infra | `Rust 2024` · `Go 1.26` · `TypeScript` · `PG18` | [triqhub.com](https://triqhub.com) |
-| **KHAOS &amp; Skynet Harness** | Autonomous Agentic AI | `Rust` · `Go` · `Python` · `MCP / ACP` | [agent.triqhub.com](https://agent.triqhub.com) · [harness.triqhub.com](https://harness.triqhub.com) |
-| **TriQHub Bidding** | GovTech &amp; Procurement | `Go 1.26` · `Rust` · `PG18 RLS` · `K8s` | [bidding.triqhub.com](https://bidding.triqhub.com) |
-| **BRASPACE / MoonProof** | NASA Space Apps 2026 | `Three.js` · `Go` · `Rust` · `GIS` · `CF Workers` | [Live Demo](https://braspace-moonproof.almeida-me.workers.dev/moonproof/) · [Repository](https://github.com/Braspace/Braspace) |
+| System | Focus | Links |
+| :--- | :--- | :--- |
+| **TriQHub** | SaaS Multi-Tenant, TriQMap &amp; Corporate Infra | [triqhub.com](https://triqhub.com) |
+| **KHAOS &amp; Skynet Harness** | Autonomous Multi-Agent Runtime &amp; MCP/ACP Tooling | [agent.triqhub.com](https://agent.triqhub.com) · [harness.triqhub.com](https://harness.triqhub.com) |
+| **TriQHub Bidding** | GovTech Public Procurement &amp; School Protection | [bidding.triqhub.com](https://bidding.triqhub.com) |
+| **BRASPACE / MoonProof** | NASA Space Apps 2026 · Lunar South Pole Navigator | [Live Demo](https://braspace-moonproof.almeida-me.workers.dev/moonproof/) · [GitHub Repo](https://github.com/Braspace/Braspace) |
 
 <br />
 
@@ -70,6 +70,8 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gustavofullstack/gustavofullstack/output/github-contribution-grid-snake.svg" />
   <img alt="GitHub Contribution Grid Snake" src="https://raw.githubusercontent.com/gustavofullstack/gustavofullstack/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
+
+<sub>Public contribution grid animation · See verified public + private velocity (14,395+ in 2026) in the telemetry panel above and the native GitHub graph below.</sub>
 
 <br /><br />
 

@@ -95,15 +95,15 @@
           <text x="990" y="164" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#10B981">GM</text>
 
           <!-- Coordinates Tag -->
-          <rect x="916" y="246" width="148" height="24" rx="6" fill="#0D1524" stroke="#1E293B" stroke-width="1"/>
-          <text x="990" y="262" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="0.8" fill="#94A3B8">18.9186°S · 48.2772°W</text>
+          <rect x="908" y="246" width="164" height="26" rx="6" fill="#0D1524" stroke="#2E3F5B" stroke-width="1"/>
+          <text x="990" y="263" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#CBD5E1">18.9186°S · 48.2772°W</text>
         </g>
 
         <!-- Status Badge -->
-        <g transform="translate(48, 44)">
-          <rect x="0" y="0" width="442" height="28" rx="14" fill="rgba(16, 185, 129, 0.14)" stroke="rgba(16, 185, 129, 0.35)" stroke-width="1"/>
-          <circle class="pulse" cx="17" cy="14" r="4" fill="#10B981"/>
-          <text x="30" y="18" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#10B981">ONLINE · ARCHITECTING AUTONOMOUS SYSTEMS · BR</text>
+        <g transform="translate(48, 42)">
+          <rect x="0" y="0" width="468" height="30" rx="15" fill="rgba(16, 185, 129, 0.14)" stroke="rgba(16, 185, 129, 0.35)" stroke-width="1"/>
+          <circle class="pulse" cx="17" cy="15" r="4" fill="#10B981"/>
+          <text x="30" y="19.5" class="mono" font-size="11.2" font-weight="600" letter-spacing="0.7" fill="#10B981">ONLINE · ARCHITECTING AUTONOMOUS SYSTEMS · BR</text>
         </g>
 
         <!-- Display Name and Handle -->

@@ -40,13 +40,13 @@
       
       <text x="52" y="92" class="mono" font-size="12.5" font-weight="600" fill="#A78BFA">role</text>
       <text x="136" y="92" class="mono" font-size="12.5" fill="#64748B">:</text>
-      <text x="156" y="92" class="mono" font-size="12.5" fill="#10B981">Founder @ TriQHub  |  Computer &amp; Software Engineer</text>
+      <text x="156" y="92" class="mono" font-size="12.5" fill="#10B981">Founder @ TriQHub  |  Principal Systems &amp; AI Architect</text>
       <text x="52" y="113" class="mono" font-size="12.5" font-weight="600" fill="#A78BFA">focus</text>
       <text x="136" y="113" class="mono" font-size="12.5" fill="#64748B">:</text>
       <text x="156" y="113" class="mono" font-size="12.5" fill="#CBD5E1">Autonomous Agentic Platforms, Distributed Systems, GovTech &amp; Space Tech</text>
       <text x="52" y="134" class="mono" font-size="12.5" font-weight="600" fill="#A78BFA">domains</text>
       <text x="136" y="134" class="mono" font-size="12.5" fill="#64748B">:</text>
-      <text x="156" y="134" class="mono" font-size="12.5" fill="#CBD5E1">SaaS Multi-Tenant · AI Commerce (sampapods.com) · HealthTech · LegalTech</text>
+      <text x="156" y="134" class="mono" font-size="12.5" fill="#CBD5E1">SaaS Multi-Tenant · AI Commerce · HealthTech · LegalTech</text>
       <text x="52" y="155" class="mono" font-size="12.5" font-weight="600" fill="#A78BFA">missions</text>
       <text x="136" y="155" class="mono" font-size="12.5" fill="#64748B">:</text>
       <text x="156" y="155" class="mono" font-size="12.5" fill="#F59E0B">TriQHub Core  ·  KHAOS AI  ·  BRASPACE MoonProof (NASA Space Apps 2026)</text>
@@ -55,7 +55,7 @@
       <text x="156" y="176" class="mono" font-size="12.5" fill="#38BDF8">Ship fast, engineer for scale, automate everything that repeats.</text>
       <text x="52" y="197" class="mono" font-size="12.5" font-weight="600" fill="#A78BFA">location</text>
       <text x="136" y="197" class="mono" font-size="12.5" fill="#64748B">:</text>
-      <text x="156" y="197" class="mono" font-size="12.5" fill="#94A3B8">Uberlândia, Minas Gerais — Brazil  (UTC-3)</text>
+      <text x="156" y="197" class="mono" font-size="12.5" fill="#CBD5E1">Uberlândia, Minas Gerais — Brazil  (UTC-3)</text>
 
       <!-- Closing Prompt + Blinking Cursor -->
       <text x="30" y="221" class="mono" font-size="12" font-weight="700" fill="#10B981">❯</text>
