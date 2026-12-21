@@ -238,6 +238,21 @@ async function main() {
   const fromIso = `${TARGET_YEAR}-01-01T00:00:00Z`;
   const toIso = `${TARGET_YEAR}-12-31T23:59:59Z`;
 
+  const startHistoryYear = Math.max(2023, TARGET_YEAR - 3);
+  const historyYears = [];
+  for (let y = startHistoryYear; y <= TARGET_YEAR; y += 1) {
+    historyYears.push(y);
+  }
+  const priorYears = historyYears.filter((y) => y < TARGET_YEAR);
+  const priorYearAliases = priorYears
+    .map(
+      (y) => `
+        y${y}: contributionsCollection(from: "${y}-01-01T00:00:00Z", to: "${y}-12-31T23:59:59Z") {
+          contributionCalendar { totalContributions }
+        }`,
+    )
+    .join("");
+
   const query = `
     query($login: String!, $from: DateTime!, $to: DateTime!) {
       user(login: $login) {
@@ -245,16 +260,7 @@ async function main() {
         name
         followers { totalCount }
         following { totalCount }
-        publicRepos: repositories(privacy: PUBLIC, isFork: false) { totalCount }
-        y2023: contributionsCollection(from: "2023-01-01T00:00:00Z", to: "2023-12-31T23:59:59Z") {
-          contributionCalendar { totalContributions }
-        }
-        y2024: contributionsCollection(from: "2024-01-01T00:00:00Z", to: "2024-12-31T23:59:59Z") {
-          contributionCalendar { totalContributions }
-        }
-        y2025: contributionsCollection(from: "2025-01-01T00:00:00Z", to: "2025-12-31T23:59:59Z") {
-          contributionCalendar { totalContributions }
-        }
+        publicRepos: repositories(privacy: PUBLIC, isFork: false) { totalCount }${priorYearAliases}
         yearStats: contributionsCollection(from: $from, to: $to) {
           totalCommitContributions
           totalPullRequestContributions
@@ -363,21 +369,15 @@ async function main() {
     ? baseline.weeklySparkline
     : cal.sparkline;
 
-  const yearlyHistory = {
-    2023: Math.max(
-      Number(user.y2023?.contributionCalendar?.totalContributions || 0),
-      Number(baseline?.yearlyHistory?.["2023"] || 0),
-    ),
-    2024: Math.max(
-      Number(user.y2024?.contributionCalendar?.totalContributions || 0),
-      Number(baseline?.yearlyHistory?.["2024"] || 0),
-    ),
-    2025: Math.max(
-      Number(user.y2025?.contributionCalendar?.totalContributions || 0),
-      Number(baseline?.yearlyHistory?.["2025"] || 0),
-    ),
-    [String(TARGET_YEAR)]: contributions.total,
-  };
+  const yearlyHistory = {};
+  for (const y of priorYears) {
+    const key = String(y);
+    yearlyHistory[key] = Math.max(
+      Number(user[`y${y}`]?.contributionCalendar?.totalContributions || 0),
+      Number(baseline?.yearlyHistory?.[key] || 0),
+    );
+  }
+  yearlyHistory[String(TARGET_YEAR)] = contributions.total;
 
   const useFreshLangs = hasPrivateRepoAccess && freshLangs.languages.length >= 4;
   const languages = useFreshLangs
