@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-label="Gustavo Mendes — @gustavofullstack Hero Banner (light)">
+  <title>Gustavo Mendes — @gustavofullstack Hero Banner (light)</title>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+    
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes ringPulse {
+        0% { transform: scale(0.96); opacity: 0.48; }
+        50% { transform: scale(1.04); opacity: 0.16; }
+        100% { transform: scale(0.96); opacity: 0.48; }
+      }
+      @keyframes orbitSpin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes orbitSpinRev {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      .pulse { animation: pulseDot 2.2s ease-in-out infinite; }
+      .orbit-a { transform-origin: 990px 158px; animation: orbitSpin 38s linear infinite; }
+      .orbit-b { transform-origin: 990px 158px; animation: orbitSpinRev 54s linear infinite; }
+      .ring-p { transform-origin: 990px 158px; animation: ringPulse 5.5s ease-in-out infinite; }
+    
+  </style>
+  <defs>
+    
+      <linearGradient id="heroBg-light" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#F8FAFC"/>
+        <stop offset="55%" stop-color="#FFFFFF"/>
+        <stop offset="100%" stop-color="#F1F5F9"/>
+      </linearGradient>
+      <linearGradient id="heroAccent-light" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#059669" stop-opacity="0.95"/>
+        <stop offset="48%" stop-color="#0284C7" stop-opacity="0.85"/>
+        <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.75"/>
+      </linearGradient>
+      <linearGradient id="nameGrad-light" x1="0" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#0F172A"/>
+        <stop offset="70%" stop-color="#0F172A"/>
+        <stop offset="100%" stop-color="#059669"/>
+      </linearGradient>
+      <radialGradient id="glowA-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(990 140) scale(360 280)">
+        <stop offset="0%" stop-color="#10B981" stop-opacity="0.11"/>
+        <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="glowB-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 60) scale(360 240)">
+        <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.09"/>
+        <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="glowC-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 310) scale(300 200)">
+        <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.07"/>
+        <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+      </radialGradient>
+      <pattern id="gridPat-light" width="40" height="40" patternUnits="userSpaceOnUse">
+        <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E8EEF5" stroke-width="0.9"/>
+      </pattern>
+      <clipPath id="heroClip-light">
+        <rect x="1" y="1" width="1198" height="318" rx="20"/>
+      </clipPath>
+    
+  </defs>
+  
+      <g clip-path="url(#heroClip-light)">
+        <rect x="0" y="0" width="1200" height="320" fill="url(#heroBg-light)"/>
+        <rect x="0" y="0" width="1200" height="320" fill="url(#gridPat-light)" opacity="0.58"/>
+        <rect x="0" y="0" width="1200" height="320" fill="url(#glowA-light)"/>
+        <rect x="0" y="0" width="1200" height="320" fill="url(#glowB-light)"/>
+        <rect x="0" y="0" width="1200" height="320" fill="url(#glowC-light)"/>
+
+        <!-- Top hairline accent bar -->
+        <rect x="0" y="0" width="1200" height="3" fill="url(#heroAccent-light)"/>
+
+        <!-- Architectural Orbital Emblem (Right Side) -->
+        <g opacity="0.95">
+          <circle class="ring-p" cx="990" cy="158" r="142" stroke="#059669" stroke-opacity="0.18" stroke-width="1"/>
+          <circle cx="990" cy="158" r="108" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 6"/>
+          <circle cx="990" cy="158" r="70" stroke="#0284C7" stroke-opacity="0.28" stroke-width="1"/>
+          <g class="orbit-a">
+            <circle cx="990" cy="158" r="108" stroke="url(#heroAccent-light)" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="90 590"/>
+            <circle cx="1098" cy="158" r="4.5" fill="#059669"/>
+            <circle cx="1098" cy="158" r="9" fill="#059669" fill-opacity="0.22"/>
+          </g>
+          <g class="orbit-b">
+            <circle cx="990" cy="158" r="70" stroke="#7C3AED" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="45 395"/>
+            <circle cx="990" cy="88" r="3.5" fill="#0284C7"/>
+            <circle cx="920" cy="158" r="3" fill="#7C3AED"/>
+          </g>
+          <!-- Center Core Hex -->
+          <polygon points="990,126 1018,142 1018,174 990,190 962,174 962,142" fill="#F1F5F9" stroke="#059669" stroke-opacity="0.65" stroke-width="1.5"/>
+          <text x="990" y="164" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#059669">GM</text>
+
+          <!-- Coordinates Tag -->
+          <rect x="916" y="246" width="148" height="24" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+          <text x="990" y="262" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="0.8" fill="#475569">18.9186°S · 48.2772°W</text>
+        </g>
+
+        <!-- Status Badge -->
+        <g transform="translate(48, 44)">
+          <rect x="0" y="0" width="442" height="28" rx="14" fill="rgba(5, 150, 105, 0.10)" stroke="rgba(5, 150, 105, 0.28)" stroke-width="1"/>
+          <circle class="pulse" cx="17" cy="14" r="4" fill="#059669"/>
+          <text x="30" y="18" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#059669">ONLINE · ARCHITECTING AUTONOMOUS SYSTEMS · BR</text>
+        </g>
+
+        <!-- Display Name and Handle -->
+        <text x="48" y="138" class="sans" font-size="52" font-weight="800" letter-spacing="-1.6" fill="url(#nameGrad-light)">Gustavo Mendes</text>
+        <text x="48" y="170" class="mono" font-size="15.5" font-weight="600" fill="#0284C7">@gustavofullstack</text>
+        <text x="224" y="170" class="mono" font-size="14" fill="#64748B">/</text>
+        <text x="242" y="170" class="sans" font-size="14.5" font-weight="500" fill="#475569">Uberlândia, MG · Brazil (UTC-3)</text>
+
+        <!-- Value Proposition -->
+        <text x="48" y="206" class="sans" font-size="16.5" font-weight="500" fill="#334155">Founder @ TriQHub  ·  Principal Systems &amp; AI Architect  ·  NASA Space Apps 2026</text>
+
+        <!-- Bottom Telemetry Chips -->
+        
+      <g transform="translate(48, 238)">
+        <rect x="0" y="0" width="198" height="38" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+        <circle cx="16" cy="19" r="3.5" fill="#059669"/>
+        <text x="28" y="23.5" class="mono" font-size="11.5" font-weight="600" fill="#334155">14,393+ Contribs (2026)</text>
+      </g>
+      <g transform="translate(260, 238)">
+        <rect x="0" y="0" width="148" height="38" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+        <circle cx="16" cy="19" r="3.5" fill="#0284C7"/>
+        <text x="28" y="23.5" class="mono" font-size="11.5" font-weight="600" fill="#334155">213d Max Streak</text>
+      </g>
+      <g transform="translate(422, 238)">
+        <rect x="0" y="0" width="238" height="38" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+        <circle cx="16" cy="19" r="3.5" fill="#7C3AED"/>
+        <text x="28" y="23.5" class="mono" font-size="11.5" font-weight="600" fill="#334155">Polyglot: Rust · Go · TS · Py</text>
+      </g>
+      <g transform="translate(674, 238)">
+        <rect x="0" y="0" width="226" height="38" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+        <circle cx="16" cy="19" r="3.5" fill="#D97706"/>
+        <text x="28" y="23.5" class="mono" font-size="11.5" font-weight="600" fill="#334155">AI Agents · GovTech · Space</text>
+      </g>
+      </g>
+
+      <rect x="1" y="1" width="1198" height="318" rx="20" stroke="#E2E8F0" stroke-width="1.2"/>
+    
+</svg>

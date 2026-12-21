@@ -1,0 +1,14 @@
+{
+  "name": "gustavofullstack-profile",
+  "private": true,
+  "type": "module",
+  "description": "Dynamic GitHub Profile Engine for @gustavofullstack — pure vector SVGs, zero external dependencies",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "fetch": "node scripts/fetch-metrics.mjs",
+    "build": "node scripts/generate-assets.mjs",
+    "refresh": "node scripts/fetch-metrics.mjs && node scripts/generate-assets.mjs"
+  }
+}

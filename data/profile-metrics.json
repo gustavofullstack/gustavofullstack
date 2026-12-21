@@ -1,0 +1,118 @@
+{
+  "username": "gustavofullstack",
+  "name": "Gustavo Mendes Almeida Rodrigues",
+  "location": "Uberlândia, MG · Brazil",
+  "year": 2026,
+  "updatedAt": "2026-12-21",
+  "publicRepos": 0,
+  "followers": 1,
+  "following": 3,
+  "reposAnalyzed": 17,
+  "contributions": {
+    "total": 14393,
+    "publicCommits": 725,
+    "pullRequests": 319,
+    "issues": 139,
+    "restricted": 13201,
+    "activeDays": 245,
+    "maxStreak": 213,
+    "currentStreak": 18,
+    "peakDay": {
+      "date": "2026-10-11",
+      "count": 676
+    }
+  },
+  "weeklySparkline": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    23,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    331,
+    268,
+    300,
+    246,
+    165,
+    147,
+    172,
+    258,
+    161,
+    91,
+    41,
+    68,
+    45,
+    39,
+    107,
+    81,
+    42,
+    44,
+    70,
+    210,
+    303,
+    145,
+    414,
+    686,
+    1099,
+    2102,
+    1415,
+    402,
+    848,
+    1422,
+    1051,
+    502,
+    583,
+    190,
+    170,
+    147,
+    0
+  ],
+  "languages": [
+    {
+      "name": "TypeScript",
+      "bytes": 67924699,
+      "percentage": 64.4,
+      "color": "#3178C6"
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 12092770,
+      "percentage": 11.5,
+      "color": "#F1E05A"
+    },
+    {
+      "name": "Python",
+      "bytes": 11683685,
+      "percentage": 11.1,
+      "color": "#3572A5"
+    },
+    {
+      "name": "Go",
+      "bytes": 9334328,
+      "percentage": 8.9,
+      "color": "#00ADD8"
+    },
+    {
+      "name": "SQL & Infra",
+      "bytes": 2524475,
+      "percentage": 2.4,
+      "color": "#10B981"
+    },
+    {
+      "name": "Rust",
+      "bytes": 1745752,
+      "percentage": 1.7,
+      "color": "#DEA584"
+    }
+  ],
+  "scope": "public+private-verified"
+}
