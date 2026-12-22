@@ -1064,12 +1064,12 @@
       },
       {
         "date": "2026-07-01",
-        "count": 5,
+        "count": 6,
         "level": 1
       },
       {
         "date": "2026-07-02",
-        "count": 3,
+        "count": 2,
         "level": 1
       },
       {
@@ -2093,38 +2093,38 @@
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 67924636,
-      "percentage": 64.4,
+      "bytes": 68594153,
+      "percentage": 64.7,
       "color": "#3178C6"
     },
     {
       "name": "JavaScript",
       "bytes": 12135271,
-      "percentage": 11.5,
+      "percentage": 11.4,
       "color": "#F1E05A"
     },
     {
       "name": "Python",
-      "bytes": 11683685,
+      "bytes": 11796246,
       "percentage": 11.1,
       "color": "#3572A5"
     },
     {
       "name": "Go",
       "bytes": 9334175,
-      "percentage": 8.9,
+      "percentage": 8.8,
       "color": "#00ADD8"
     },
     {
       "name": "SQL & Infra",
-      "bytes": 2527298,
+      "bytes": 2560580,
       "percentage": 2.4,
       "color": "#10B981"
     },
     {
       "name": "Rust",
       "bytes": 1745752,
-      "percentage": 1.7,
+      "percentage": 1.6,
       "color": "#DEA584"
     }
   ],
