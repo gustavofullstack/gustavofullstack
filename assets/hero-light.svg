@@ -42,7 +42,7 @@
         <!-- Highlight Strip -->
         <line x1="32" y1="194" x2="808" y2="194" stroke="#CBD5E1" stroke-width="1.2"/>
         <circle cx="40" cy="221" r="4.5" fill="#059669"/>
-        <text x="54" y="226" class="sans" font-size="15" font-weight="700" fill="#0F172A">14,417+ Contribs (2026)</text>
+        <text x="54" y="226" class="sans" font-size="15" font-weight="700" fill="#0F172A">14,440+ Contribs (2026)</text>
 
         <circle cx="292" cy="221" r="4.5" fill="#0369A1"/>
         <text x="306" y="226" class="sans" font-size="15" font-weight="700" fill="#0F172A">213d Max Streak</text>
