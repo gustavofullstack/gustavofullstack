@@ -9,15 +9,15 @@
   "following": 3,
   "reposAnalyzed": 18,
   "contributions": {
-    "total": 14512,
+    "total": 14518,
     "publicCommits": 741,
     "pullRequests": 319,
     "reviews": 8,
     "issues": 139,
-    "restricted": 13303,
-    "activeDays": 247,
+    "restricted": 13309,
+    "activeDays": 248,
     "maxStreak": 213,
-    "currentStreak": 20,
+    "currentStreak": 21,
     "peakDay": {
       "date": "2026-10-11",
       "count": 676
@@ -93,15 +93,15 @@
     {
       "month": "Dec",
       "key": "2026-12",
-      "total": 1219,
-      "activeDays": 20
+      "total": 1225,
+      "activeDays": 21
     }
   ],
   "yearlyHistory": {
     "2023": 1,
     "2024": 1,
     "2025": 1,
-    "2026": 14512
+    "2026": 14518
   },
   "calendarDays": [
     [
@@ -1064,12 +1064,12 @@
       },
       {
         "date": "2026-07-01",
-        "count": 5,
+        "count": 6,
         "level": 1
       },
       {
         "date": "2026-07-02",
-        "count": 3,
+        "count": 2,
         "level": 1
       },
       {
@@ -1989,13 +1989,13 @@
       },
       {
         "date": "2026-12-23",
-        "count": 69,
+        "count": 74,
         "level": 1
       },
       {
         "date": "2026-12-24",
-        "count": 0,
-        "level": 0
+        "count": 1,
+        "level": 1
       },
       {
         "date": "2026-12-25",
@@ -2087,44 +2087,44 @@
     583,
     190,
     168,
-    279,
+    285,
     0
   ],
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 67149820,
-      "percentage": 64.5,
+      "bytes": 66888123,
+      "percentage": 64.6,
       "color": "#3178C6"
     },
     {
       "name": "JavaScript",
-      "bytes": 12135271,
-      "percentage": 11.6,
+      "bytes": 11839623,
+      "percentage": 11.4,
       "color": "#F1E05A"
     },
     {
       "name": "Python",
-      "bytes": 11683685,
-      "percentage": 11.2,
+      "bytes": 11457748,
+      "percentage": 11.1,
       "color": "#3572A5"
     },
     {
       "name": "Go",
       "bytes": 9118530,
-      "percentage": 8.7,
+      "percentage": 8.8,
       "color": "#00ADD8"
     },
     {
       "name": "SQL & Infra",
-      "bytes": 2527298,
+      "bytes": 2463934,
       "percentage": 2.4,
       "color": "#10B981"
     },
     {
       "name": "Rust",
       "bytes": 1712528,
-      "percentage": 1.6,
+      "percentage": 1.7,
       "color": "#DEA584"
     }
   ],
