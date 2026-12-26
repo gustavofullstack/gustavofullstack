@@ -21,15 +21,15 @@
         <rect x="0" y="0" width="268" height="116" rx="14" fill="url(#kBg-dark)" stroke="#3B4F6B" stroke-width="1.2"/>
         <rect x="20" y="16" width="32" height="4" rx="2" fill="#34D399"/>
         <text x="20" y="39" class="mono" font-size="12" font-weight="700" letter-spacing="0.4" fill="#CBD5E1">TOTAL CONTRIBUTIONS</text>
-        <text x="20" y="79" class="sans" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#34D399">14,537</text>
+        <text x="20" y="79" class="sans" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#34D399">14,554</text>
         <text x="20" y="102" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">FY 2026 YTD</text>
       </g>
       <g transform="translate(286, 46)">
         <rect x="0" y="0" width="268" height="116" rx="14" fill="url(#kBg-dark)" stroke="#3B4F6B" stroke-width="1.2"/>
         <rect x="20" y="16" width="32" height="4" rx="2" fill="#FFFFFF"/>
         <text x="20" y="39" class="mono" font-size="12" font-weight="700" letter-spacing="0.4" fill="#CBD5E1">COMMITS &amp; CODE</text>
-        <text x="20" y="79" class="sans" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#FFFFFF">14,069</text>
-        <text x="20" y="102" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">747 pub · 13.3k priv</text>
+        <text x="20" y="79" class="sans" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#FFFFFF">14,086</text>
+        <text x="20" y="102" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">748 pub · 13.3k priv</text>
       </g>
       <g transform="translate(570, 46)">
         <rect x="0" y="0" width="268" height="116" rx="14" fill="url(#kBg-dark)" stroke="#3B4F6B" stroke-width="1.2"/>
@@ -50,14 +50,14 @@
         <rect x="20" y="16" width="32" height="4" rx="2" fill="#34D399"/>
         <text x="20" y="39" class="mono" font-size="12" font-weight="700" letter-spacing="0.4" fill="#CBD5E1">LONGEST STREAK</text>
         <text x="20" y="79" class="sans" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#34D399">213d</text>
-        <text x="20" y="102" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">Current: 22d</text>
+        <text x="20" y="102" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">Current: 23d</text>
       </g>
       <g transform="translate(570, 178)">
         <rect x="0" y="0" width="268" height="116" rx="14" fill="url(#kBg-dark)" stroke="#3B4F6B" stroke-width="1.2"/>
         <rect x="20" y="16" width="32" height="4" rx="2" fill="#FBBF24"/>
         <text x="20" y="39" class="mono" font-size="12" font-weight="700" letter-spacing="0.4" fill="#CBD5E1">PEAK SINGLE DAY</text>
         <text x="20" y="79" class="sans" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#FBBF24">676</text>
-        <text x="20" y="102" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">Oct 11 · 249d active</text>
+        <text x="20" y="102" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">Oct 11 · 250d active</text>
       </g>
     
 </svg>
