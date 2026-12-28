@@ -3,18 +3,18 @@
   "name": "Gustavo Mendes Almeida Rodrigues",
   "location": "Uberlândia, MG · Brazil",
   "year": 2026,
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "publicRepos": 1,
   "followers": 2,
   "following": 3,
   "reposAnalyzed": 18,
   "contributions": {
-    "total": 14672,
+    "total": 14679,
     "publicCommits": 751,
     "pullRequests": 319,
     "reviews": 8,
     "issues": 139,
-    "restricted": 13453,
+    "restricted": 13460,
     "activeDays": 251,
     "maxStreak": 213,
     "currentStreak": 24,
@@ -93,7 +93,7 @@
     {
       "month": "Dec",
       "key": "2026-12",
-      "total": 1379,
+      "total": 1386,
       "activeDays": 24
     }
   ],
@@ -101,7 +101,7 @@
     "2023": 1,
     "2024": 1,
     "2025": 1,
-    "2026": 14672
+    "2026": 14679
   },
   "calendarDays": [
     [
@@ -1064,12 +1064,12 @@
       },
       {
         "date": "2026-07-01",
-        "count": 5,
+        "count": 6,
         "level": 1
       },
       {
         "date": "2026-07-02",
-        "count": 3,
+        "count": 2,
         "level": 1
       },
       {
@@ -2011,7 +2011,7 @@
     [
       {
         "date": "2026-12-27",
-        "count": 1,
+        "count": 8,
         "level": 1
       },
       {
@@ -2088,43 +2088,43 @@
     190,
     168,
     438,
-    1
+    8
   ],
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 69244160,
+      "bytes": 70548017,
       "percentage": 65.3,
       "color": "#3178C6"
     },
     {
       "name": "JavaScript",
       "bytes": 11932573,
-      "percentage": 11.2,
+      "percentage": 11,
       "color": "#F1E05A"
     },
     {
       "name": "Python",
       "bytes": 11457748,
-      "percentage": 10.8,
+      "percentage": 10.6,
       "color": "#3572A5"
     },
     {
       "name": "Go",
-      "bytes": 9217521,
-      "percentage": 8.7,
+      "bytes": 9733198,
+      "percentage": 9,
       "color": "#00ADD8"
     },
     {
       "name": "SQL & Infra",
-      "bytes": 2466069,
+      "bytes": 2513905,
       "percentage": 2.3,
       "color": "#10B981"
     },
     {
       "name": "Rust",
-      "bytes": 1851224,
-      "percentage": 1.7,
+      "bytes": 1980491,
+      "percentage": 1.8,
       "color": "#DEA584"
     }
   ],
