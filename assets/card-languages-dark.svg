@@ -22,15 +22,15 @@
       <text x="350" y="36" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#38BDF8">19 REPOS</text>
 
       <rect x="24" y="66" width="372" height="14" rx="7" fill="#1E293B"/>
-      <g clip-path="url(#clStack-dark)"><rect x="24.00" y="66" width="244.78" height="14" fill="#3178C6"/><rect x="268.78" y="66" width="40.55" height="14" fill="#F1E05A"/><rect x="309.33" y="66" width="38.69" height="14" fill="#3572A5"/><rect x="348.02" y="66" width="32.74" height="14" fill="#00ADD8"/><rect x="380.76" y="66" width="8.56" height="14" fill="#10B981"/><rect x="389.32" y="66" width="6.68" height="14" fill="#DEA584"/></g>
+      <g clip-path="url(#clStack-dark)"><rect x="24.00" y="66" width="244.40" height="14" fill="#3178C6"/><rect x="268.40" y="66" width="40.55" height="14" fill="#F1E05A"/><rect x="308.95" y="66" width="38.69" height="14" fill="#3572A5"/><rect x="347.64" y="66" width="33.11" height="14" fill="#00ADD8"/><rect x="380.75" y="66" width="8.56" height="14" fill="#10B981"/><rect x="389.31" y="66" width="6.69" height="14" fill="#DEA584"/></g>
 
       
       <g transform="translate(24, 104)">
         <circle cx="6" cy="9" r="5" fill="#3178C6"/>
         <text x="20" y="14" class="sans" font-size="14.5" font-weight="700" fill="#F1F5F9">TypeScript</text>
         <rect x="130" y="4" width="186" height="10" rx="5" fill="#1E293B"/>
-        <rect x="130" y="4" width="122.4" height="10" rx="5" fill="#3178C6"/>
-        <text x="372" y="14" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">65.8%</text>
+        <rect x="130" y="4" width="122.2" height="10" rx="5" fill="#3178C6"/>
+        <text x="372" y="14" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">65.7%</text>
       </g>
       <g transform="translate(24, 135)">
         <circle cx="6" cy="9" r="5" fill="#F1E05A"/>
@@ -50,8 +50,8 @@
         <circle cx="6" cy="9" r="5" fill="#00ADD8"/>
         <text x="20" y="14" class="sans" font-size="14.5" font-weight="700" fill="#F1F5F9">Go</text>
         <rect x="130" y="4" width="186" height="10" rx="5" fill="#1E293B"/>
-        <rect x="130" y="4" width="16.4" height="10" rx="5" fill="#00ADD8"/>
-        <text x="372" y="14" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">8.8%</text>
+        <rect x="130" y="4" width="16.6" height="10" rx="5" fill="#00ADD8"/>
+        <text x="372" y="14" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">8.9%</text>
       </g>
       <g transform="translate(24, 228)">
         <circle cx="6" cy="9" r="5" fill="#10B981"/>

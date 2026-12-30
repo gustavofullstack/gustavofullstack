@@ -3,18 +3,18 @@
   "name": "Gustavo Mendes Almeida Rodrigues",
   "location": "Uberlândia, MG · Brazil",
   "year": 2026,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "publicRepos": 1,
   "followers": 2,
   "following": 3,
   "reposAnalyzed": 19,
   "contributions": {
-    "total": 14810,
+    "total": 14824,
     "publicCommits": 756,
     "pullRequests": 319,
     "reviews": 8,
     "issues": 139,
-    "restricted": 13586,
+    "restricted": 13600,
     "activeDays": 253,
     "maxStreak": 213,
     "currentStreak": 26,
@@ -93,7 +93,7 @@
     {
       "month": "Dec",
       "key": "2026-12",
-      "total": 1517,
+      "total": 1531,
       "activeDays": 26
     }
   ],
@@ -101,7 +101,7 @@
     "2023": 1,
     "2024": 1,
     "2025": 1,
-    "2026": 14810
+    "2026": 14824
   },
   "calendarDays": [
     [
@@ -1064,12 +1064,12 @@
       },
       {
         "date": "2026-07-01",
-        "count": 5,
+        "count": 6,
         "level": 1
       },
       {
         "date": "2026-07-02",
-        "count": 3,
+        "count": 2,
         "level": 1
       },
       {
@@ -2021,7 +2021,7 @@
       },
       {
         "date": "2026-12-29",
-        "count": 16,
+        "count": 30,
         "level": 1
       },
       {
@@ -2088,36 +2088,36 @@
     190,
     168,
     469,
-    108
+    122
   ],
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 72508399,
-      "percentage": 65.8,
+      "bytes": 72696256,
+      "percentage": 65.7,
       "color": "#3178C6"
     },
     {
       "name": "JavaScript",
-      "bytes": 11991253,
+      "bytes": 11996658,
       "percentage": 10.9,
       "color": "#F1E05A"
     },
     {
       "name": "Python",
-      "bytes": 11457748,
+      "bytes": 11457735,
       "percentage": 10.4,
       "color": "#3572A5"
     },
     {
       "name": "Go",
-      "bytes": 9736490,
-      "percentage": 8.8,
+      "bytes": 9878316,
+      "percentage": 8.9,
       "color": "#00ADD8"
     },
     {
       "name": "SQL & Infra",
-      "bytes": 2513905,
+      "bytes": 2516374,
       "percentage": 2.3,
       "color": "#10B981"
     },
