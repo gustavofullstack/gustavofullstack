@@ -3,18 +3,18 @@
   "name": "Gustavo Mendes Almeida Rodrigues",
   "location": "Uberlândia, MG · Brazil",
   "year": 2026,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "publicRepos": 1,
   "followers": 2,
   "following": 3,
   "reposAnalyzed": 19,
   "contributions": {
-    "total": 14834,
+    "total": 14853,
     "publicCommits": 758,
     "pullRequests": 319,
     "reviews": 8,
     "issues": 139,
-    "restricted": 13608,
+    "restricted": 13627,
     "activeDays": 254,
     "maxStreak": 213,
     "currentStreak": 27,
@@ -93,7 +93,7 @@
     {
       "month": "Dec",
       "key": "2026-12",
-      "total": 1541,
+      "total": 1560,
       "activeDays": 27
     }
   ],
@@ -101,7 +101,7 @@
     "2023": 1,
     "2024": 1,
     "2025": 1,
-    "2026": 14834
+    "2026": 14853
   },
   "calendarDays": [
     [
@@ -1064,12 +1064,12 @@
       },
       {
         "date": "2026-07-01",
-        "count": 5,
+        "count": 6,
         "level": 1
       },
       {
         "date": "2026-07-02",
-        "count": 3,
+        "count": 2,
         "level": 1
       },
       {
@@ -2026,7 +2026,7 @@
       },
       {
         "date": "2026-12-30",
-        "count": 9,
+        "count": 28,
         "level": 1
       },
       {
@@ -2088,25 +2088,25 @@
     190,
     168,
     469,
-    132
+    151
   ],
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 72791881,
-      "percentage": 65.7,
+      "bytes": 72844143,
+      "percentage": 65.8,
       "color": "#3178C6"
     },
     {
       "name": "JavaScript",
-      "bytes": 12022062,
+      "bytes": 12027079,
       "percentage": 10.9,
       "color": "#F1E05A"
     },
     {
       "name": "Python",
-      "bytes": 11457735,
-      "percentage": 10.4,
+      "bytes": 11458110,
+      "percentage": 10.3,
       "color": "#3572A5"
     },
     {
