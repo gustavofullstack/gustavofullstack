@@ -9,25 +9,25 @@
   "following": 3,
   "reposAnalyzed": 19,
   "contributions": {
-    "total": 117,
+    "total": 155,
     "publicCommits": 1,
     "pullRequests": 0,
     "reviews": 0,
     "issues": 0,
-    "restricted": 116,
+    "restricted": 154,
     "activeDays": 1,
     "maxStreak": 1,
     "currentStreak": 1,
     "peakDay": {
       "date": "2027-01-01",
-      "count": 117
+      "count": 155
     }
   },
   "monthly": [
     {
       "month": "Jan",
       "key": "2027-01",
-      "total": 117,
+      "total": 155,
       "activeDays": 1
     },
     {
@@ -101,13 +101,13 @@
     "2024": 1,
     "2025": 1,
     "2026": 15075,
-    "2027": 117
+    "2027": 155
   },
   "calendarDays": [
     [
       {
         "date": "2027-01-01",
-        "count": 117,
+        "count": 155,
         "level": 4
       },
       {
@@ -2093,38 +2093,38 @@
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 74974347,
-      "percentage": 64.8,
+      "bytes": 75907875,
+      "percentage": 64.5,
       "color": "#3178C6"
     },
     {
       "name": "Go",
-      "bytes": 12324267,
-      "percentage": 10.6,
+      "bytes": 12938590,
+      "percentage": 11,
       "color": "#00ADD8"
     },
     {
       "name": "JavaScript",
-      "bytes": 12033844,
-      "percentage": 10.4,
+      "bytes": 12102868,
+      "percentage": 10.3,
       "color": "#F1E05A"
     },
     {
       "name": "Python",
       "bytes": 11458110,
-      "percentage": 9.9,
+      "percentage": 9.7,
       "color": "#3572A5"
     },
     {
       "name": "SQL & Infra",
-      "bytes": 2723048,
-      "percentage": 2.3,
+      "bytes": 2771368,
+      "percentage": 2.4,
       "color": "#10B981"
     },
     {
       "name": "Rust",
-      "bytes": 2371449,
-      "percentage": 2,
+      "bytes": 2412275,
+      "percentage": 2.1,
       "color": "#DEA584"
     }
   ],
