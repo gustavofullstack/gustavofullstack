@@ -5,29 +5,29 @@
   "year": 2027,
   "updatedAt": "2027-01-01",
   "publicRepos": 1,
-  "followers": 2,
+  "followers": 3,
   "following": 3,
   "reposAnalyzed": 19,
   "contributions": {
-    "total": 65,
-    "publicCommits": 0,
+    "total": 117,
+    "publicCommits": 1,
     "pullRequests": 0,
     "reviews": 0,
     "issues": 0,
-    "restricted": 65,
+    "restricted": 116,
     "activeDays": 1,
     "maxStreak": 1,
     "currentStreak": 1,
     "peakDay": {
       "date": "2027-01-01",
-      "count": 65
+      "count": 117
     }
   },
   "monthly": [
     {
       "month": "Jan",
       "key": "2027-01",
-      "total": 65,
+      "total": 117,
       "activeDays": 1
     },
     {
@@ -101,13 +101,13 @@
     "2024": 1,
     "2025": 1,
     "2026": 15075,
-    "2027": 65
+    "2027": 117
   },
   "calendarDays": [
     [
       {
         "date": "2027-01-01",
-        "count": 65,
+        "count": 117,
         "level": 4
       },
       {
