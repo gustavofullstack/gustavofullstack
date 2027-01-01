@@ -9,25 +9,25 @@
   "following": 3,
   "reposAnalyzed": 19,
   "contributions": {
-    "total": 155,
-    "publicCommits": 1,
+    "total": 158,
+    "publicCommits": 2,
     "pullRequests": 0,
     "reviews": 0,
     "issues": 0,
-    "restricted": 154,
+    "restricted": 156,
     "activeDays": 1,
     "maxStreak": 1,
     "currentStreak": 1,
     "peakDay": {
       "date": "2027-01-01",
-      "count": 155
+      "count": 158
     }
   },
   "monthly": [
     {
       "month": "Jan",
       "key": "2027-01",
-      "total": 155,
+      "total": 158,
       "activeDays": 1
     },
     {
@@ -101,13 +101,13 @@
     "2024": 1,
     "2025": 1,
     "2026": 15075,
-    "2027": 155
+    "2027": 158
   },
   "calendarDays": [
     [
       {
         "date": "2027-01-01",
-        "count": 155,
+        "count": 158,
         "level": 4
       },
       {
@@ -2093,13 +2093,13 @@
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 75907875,
-      "percentage": 64.5,
+      "bytes": 75995119,
+      "percentage": 64.6,
       "color": "#3178C6"
     },
     {
       "name": "Go",
-      "bytes": 12938590,
+      "bytes": 12945726,
       "percentage": 11,
       "color": "#00ADD8"
     },
@@ -2117,14 +2117,14 @@
     },
     {
       "name": "SQL & Infra",
-      "bytes": 2771368,
+      "bytes": 2771673,
       "percentage": 2.4,
       "color": "#10B981"
     },
     {
       "name": "Rust",
-      "bytes": 2412275,
-      "percentage": 2.1,
+      "bytes": 2412479,
+      "percentage": 2,
       "color": "#DEA584"
     }
   ],
