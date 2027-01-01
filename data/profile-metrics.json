@@ -100,7 +100,7 @@
   "yearlyHistory": {
     "2024": 1,
     "2025": 1,
-    "2026": 14992,
+    "2026": 15008,
     "2027": 0
   },
   "calendarDays": [
@@ -2128,5 +2128,5 @@
       "color": "#DEA584"
     }
   ],
-  "scope": "public+private-verified"
+  "scope": "public-only"
 }
